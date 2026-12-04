@@ -1,0 +1,50 @@
+name: Auto Publish Blog Post
+
+on:
+  schedule:
+    # 北京时间 08:10 = UTC 00:10（错峰触发，避开整点拥堵）
+    - cron: '10 0 * * *'
+  # 允许你在 GitHub 页面随时点击 "Run workflow" 手动测试
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  auto-post:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate and Publish Post to Rin
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          RIN_API_URL: ${{ secrets.RIN_API_URL }}
+          RIN_ADMIN_USERNAME: ${{ secrets.RIN_ADMIN_USERNAME }}
+          RIN_ADMIN_PASSWORD: ${{ secrets.RIN_ADMIN_PASSWORD }}
+          # 可选：如果第一步 F12 看到的路径不是默认值，再在 Secrets 里覆盖
+          RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
+          RIN_FEED_PATH: ${{ secrets.RIN_FEED_PATH }}
+          # 可选：如果你未开启密码登录，改用 Cookie 或 Token
+          RIN_COOKIE: ${{ secrets.RIN_COOKIE }}
+          RIN_TOKEN: ${{ secrets.RIN_TOKEN }}
+        run: node scripts/auto-post.mjs
+
+      - name: Commit updated titles.json and markdown backup
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/titles.json generated-posts/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto-publish daily post [skip ci]"
+            git push
+          else
+            echo "No changes to commit."
+          fi
