@@ -27,12 +27,10 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           RIN_API_URL: ${{ secrets.RIN_API_URL }}
-          RIN_ADMIN_USERNAME: ${{ secrets.RIN_ADMIN_USERNAME }}
-          RIN_ADMIN_PASSWORD: ${{ secrets.RIN_ADMIN_PASSWORD }}
-          # 可选：如果第一步 F12 看到的路径不是默认值，再在 Secrets 里覆盖
+          RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+          RIN_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
           RIN_FEED_PATH: ${{ secrets.RIN_FEED_PATH }}
-          # 可选：如果你未开启密码登录，改用 Cookie 或 Token
           RIN_COOKIE: ${{ secrets.RIN_COOKIE }}
           RIN_TOKEN: ${{ secrets.RIN_TOKEN }}
         run: node scripts/auto-post.mjs
