@@ -27,3 +27,16 @@
   > A wide 16:9 modern architectural photograph of a luxury residential backyard terrace featuring rich dark-brown Zhuart bamboo decking installed with hidden fasteners, sleek black aluminum railings, minimalist outdoor lounge furniture, clean recessed deck lights, surrounded by lush landscaped greenery during golden hour with warm sidelight highlighting the wood grain texture.
 
 ---
+## 2026-12-05 - Eva-Last vs. Natural Bamboo Decking: Durability, Cost, and Climate Performance Compared
+
+- **Slug**: `eva-last-vs-natural-bamboo-decking`
+- **Post URL**: https://gangsao.com/feed/25
+- **Image Name**: `eva-last-vs-natural-bamboo-decking.jpg`
+- **Local Path**: `client/public/images/posts/eva-last-vs-natural-bamboo-decking.jpg`
+- **Cover URL**: https://gangsao.com/api/blob/images/f29daf14f1452ec0c2ff2aca8f1607263eda81dd.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > A 16:9 architectural wide-angle photograph of a modern backyard patio showcasing a clean split comparison of Eva-Last capped bamboo composite decking on the left and rich honey-brown thermally modified natural strand-woven bamboo decking on the right, crisp timber grain and protective polymer texture clearly visible in warm golden hour sunlight, minimalist outdoor dining furniture, lush green backyard landscaping, concrete retaining wall, razor-sharp focus, natural editorial photography style, subtle clean gangsao.com architectural sample tag resting unobtrusively on the deck surface.
+
+---
