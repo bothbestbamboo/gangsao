@@ -605,7 +605,7 @@ async function publishToRin(article, imageInfo) {
 
   const safeAlt = article.title.replace(/[\[\]]/g, '');
   const contentToPublish = coverUrl
-    ? '![' + safeAlt + '](' + coverUrl + ')\n\n' + article.content
+    ? '![](' + coverUrl + ')\n\n' + article.content
     : article.content;
 
   const payload = {
@@ -617,6 +617,9 @@ async function publishToRin(article, imageInfo) {
     listed: true,
     createdAt: new Date().toISOString(),
   };
+  if (coverUrl) {
+    payload.avatar = coverUrl;
+  }
 
   const res = await fetch(apiBase + feedPath, {
     method: 'POST',
