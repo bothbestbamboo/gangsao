@@ -34,7 +34,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_WORKERS_AI_TOKEN }}
           RIN_API_URL: ${{ secrets.RIN_API_URL }}
           RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
           RIN_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
