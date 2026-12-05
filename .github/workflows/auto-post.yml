@@ -7,6 +7,11 @@ on:
   # 允许你在 GitHub 页面随时点击 "Run workflow" 手动测试
   workflow_dispatch:
 
+# 防止连续手动触发或与定时任务撞车，后者自动排队等待前一次完成
+concurrency:
+  group: auto-post-gangsao
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -16,6 +21,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -26,22 +33,29 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           RIN_API_URL: ${{ secrets.RIN_API_URL }}
           RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
           RIN_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
           RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
           RIN_FEED_PATH: ${{ secrets.RIN_FEED_PATH }}
+          RIN_STORAGE_PATH: ${{ secrets.RIN_STORAGE_PATH }}
           RIN_COOKIE: ${{ secrets.RIN_COOKIE }}
           RIN_TOKEN: ${{ secrets.RIN_TOKEN }}
         run: node scripts/auto-post.mjs
 
-      - name: Commit updated titles.json and markdown backup
+      - name: Commit updated titles.json, image-prompts.md, posts and images
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/titles.json generated-posts/
+          git add scripts/titles.json
+          if [ -f scripts/image-prompts.md ]; then git add scripts/image-prompts.md; fi
+          if [ -d generated-posts ]; then git add generated-posts/; fi
+          if [ -d client/public/images/posts ]; then git add client/public/images/posts/; fi
           if ! git diff --cached --quiet; then
-            git commit -m "chore: auto-publish daily post [skip ci]"
+            git commit -m "chore: auto-publish daily post with cover image [skip ci]"
+            git pull --rebase --autostash origin main || git pull --rebase --autostash
             git push
           else
             echo "No changes to commit."
