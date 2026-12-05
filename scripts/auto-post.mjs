@@ -12,6 +12,30 @@ const PLACEHOLDER_FILENAME = 'placeholder.jpg';
 const PUBLIC_IMAGE_PREFIX = '/images/posts/';
 const CODE_FENCE = String.fromCharCode(96).repeat(3);
 
+// 站点现有标签列表（优先复用，必要时允许模型新增标签）
+const EXISTING_TAGS = [
+  'Sustainable Building Materials',
+  'Eva-Last',
+  'Composite Decking',
+  'Ambooo Decking',
+  'Outdoor Architecture',
+  'Exterior Finishes',
+  'Outdoor Living',
+  'Deck Materials',
+  'Bamboo Decking',
+  'Bamboo-Flooring',
+  'bamboo-flooring',
+  'bamboo plywood',
+  'bamboo',
+  'Pine Plywood',
+  'bamboo flooring',
+  'bamboo decking',
+  'bamboo desktop',
+  'decking',
+  'White willow bark extract',
+  'Salicin',
+];
+
 // 三级文本模型降级链路：首选 gemini-4-hydrogen -> 备选 gemini-3.8-flash -> 兜底 deepseek-flash
 const MODEL_CHAIN = [
   { name: 'gemini-4-hydrogen', provider: 'gemini' },
@@ -57,6 +81,11 @@ function buildPrompt(topic) {
     '7. Heading Rule: Do NOT include an H1 heading (# Title) inside the article body. Start section headings directly from H2 (##) and H3 (###).',
     '8. Tables: Include at least one clean Markdown comparison/specification table with concrete parameters.',
     '9. Cover Image Prompt: Write ONE concise, high-detail English prompt for a single 16:9 widescreen cover image that accurately matches this blog post. Describe the subject, outdoor architectural setting, material texture, lighting, camera angle, and clean visual composition. Relevant brand logos or clean product text are allowed to appear naturally on the image when appropriate. Output a single plain English paragraph with no line breaks and no quotes.',
+    '10. Tags Strategy: The website already has these 20 existing tags: ' + EXISTING_TAGS.join(', ') + '.',
+    '    - Assign 3 to 5 relevant tags for this post.',
+    '    - Prioritize reusing relevant tags from the existing list above, matching their exact spelling.',
+    '    - Avoid picking duplicate case/hyphen variants of the same concept in one post (for example, prefer "Bamboo Decking" instead of adding both "Bamboo Decking" and "bamboo decking").',
+    '    - If the topic genuinely needs a specific tag not covered by the existing list, you may add concise new tag(s).',
     '',
     'Return your output STRICTLY using the exact XML-like wrapper tags below (do NOT add extra commentary outside the tags, and do NOT wrap the Markdown body in code fences):',
     '',
@@ -70,7 +99,7 @@ function buildPrompt(topic) {
     'A concise 1-2 sentence meta description (under 160 characters) with no banned words.',
     '</SUMMARY>',
     '<TAGS>',
-    'Bamboo Decking, Outdoor Living, Deck Materials',
+    '3 to 5 comma-separated tags (prioritize existing tags from the list above; add new tags only when needed)',
     '</TAGS>',
     '<IMAGE_PROMPT>',
     'One single-line English prompt for a 16:9 widescreen cover image matching the post content (brand logo or clean text allowed).',
@@ -309,6 +338,37 @@ function sanitizeSlug(name, fallbackTitle) {
   return slug || ('post-' + Date.now());
 }
 
+function normalizeTags(tagsRaw) {
+  const existingMap = new Map();
+  for (const tag of EXISTING_TAGS) {
+    const key = tag.toLowerCase();
+    if (!existingMap.has(key)) {
+      existingMap.set(key, tag);
+    }
+  }
+
+  const rawList = String(tagsRaw || '')
+    .split(/[,，\n]+/)
+    .map((t) => t.replace(/^#+\s*/, '').replace(/^["']+|["']+$/g, '').trim())
+    .filter(Boolean);
+
+  const result = [];
+  const seen = new Set();
+
+  for (const rawTag of rawList) {
+    const key = rawTag.toLowerCase();
+    const normalized = existingMap.get(key) || rawTag;
+    const finalKey = normalized.toLowerCase();
+
+    if (!seen.has(finalKey)) {
+      seen.add(finalKey);
+      result.push(normalized);
+    }
+  }
+
+  return result.length > 0 ? result : ['Bamboo Decking'];
+}
+
 function normalizeImagePrompt(rawPrompt, title) {
   const cleaned = String(rawPrompt || '')
     .replace(/\r?\n/g, ' ')
@@ -342,13 +402,7 @@ function parseArticle(rawText, fallbackTopic) {
   const filename = slug + '.md';
   const imageFilename = slug + '.jpg';
   const imagePrompt = normalizeImagePrompt(rawImagePrompt, title);
-
-  const tags = tagsRaw
-    ? tagsRaw
-        .split(',')
-        .map((t) => t.trim())
-        .filter(Boolean)
-    : ['Bamboo Decking'];
+  const tags = normalizeTags(tagsRaw);
 
   if (content.length < 500) {
     throw new Error('生成正文过短，解析可能异常，已中止发布');
@@ -717,6 +771,7 @@ async function main() {
 
   console.log('优化后标题: ' + article.title);
   console.log('准备的文件名: ' + article.filename);
+  console.log('文章标签: ' + article.tags.join(', '));
   console.log('英文封面提示词: ' + article.imagePrompt);
 
   // 2. 生成 16:9 封面图（flux-1-schnell -> sdxl -> placeholder.jpg）
