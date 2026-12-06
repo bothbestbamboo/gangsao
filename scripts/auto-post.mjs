@@ -3,7 +3,7 @@ import path from 'node:path';
 
 // ================= 基础配置（域名直接写入，密钥绝不写入） =================
 const SITE_DOMAIN = 'www.gangsao.com';
-const FEED_BASE_URL = 'https://gangsao.com/feed';
+const FEED_BASE_URL = 'https://www.gangsao.com/feed';
 const TITLES_FILE = path.resolve(process.cwd(), 'scripts/titles.json');
 const IMAGE_PROMPTS_FILE = path.resolve(process.cwd(), 'scripts/image-prompts.md');
 const BACKUP_DIR = path.resolve(process.cwd(), 'generated-posts');
