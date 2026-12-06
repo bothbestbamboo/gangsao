@@ -46,12 +46,15 @@
   },
   {
     "topic": "MOSO vs. dassoXTR: The Ultimate Heavyweight Bamboo Decking Showdown",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "MOSO vs. dassoXTR: Heavyweight Bamboo Decking Comparison and Spec Breakdown",
+    "slug": "https://www.gangsao.com/feed/26",
+    "filename": "moso-vs-dassoxtr-bamboo-decking-comparison.md",
+    "published": true,
+    "model": "gemini-3.8-flash",
+    "publishedAt": "2026-12-06T08:27:04.781Z",
+    "image": "moso-vs-dassoxtr-bamboo-decking-comparison.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/7cf7581592f067324dc988d17b2fc9efaf70589b.jpg",
+    "imageSource": "flux-1-schnell"
   },
   {
     "topic": "REBO Bamboo vs. Traditional Cedar: Which Lasts Longer in Harsh Climates?",

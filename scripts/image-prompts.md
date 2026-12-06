@@ -40,3 +40,16 @@
   > A 16:9 architectural wide-angle photograph of a modern backyard patio showcasing a clean split comparison of Eva-Last capped bamboo composite decking on the left and rich honey-brown thermally modified natural strand-woven bamboo decking on the right, crisp timber grain and protective polymer texture clearly visible in warm golden hour sunlight, minimalist outdoor dining furniture, lush green backyard landscaping, concrete retaining wall, razor-sharp focus, natural editorial photography style, subtle clean gangsao.com architectural sample tag resting unobtrusively on the deck surface.
 
 ---
+## 2026-12-06 - MOSO vs. dassoXTR: Heavyweight Bamboo Decking Comparison and Spec Breakdown
+
+- **Slug**: `moso-vs-dassoxtr-bamboo-decking-comparison`
+- **Post URL**: https://www.gangsao.com/feed/26
+- **Image Name**: `moso-vs-dassoxtr-bamboo-decking-comparison.jpg`
+- **Local Path**: `client/public/images/posts/moso-vs-dassoxtr-bamboo-decking-comparison.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/7cf7581592f067324dc988d17b2fc9efaf70589b.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > A wide 16:9 architectural photograph of a high-end modern residential deck overlooking the ocean, showcasing side-by-side installed panels of dark espresso and warm caramel thermo-treated bamboo decking, natural sunlight highlighting the dense parallel wood grain textures, stainless steel hidden clips, low-angle perspective, clean minimalist concrete and glass backdrop, ultra-sharp focus.
+
+---
