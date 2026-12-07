@@ -58,12 +58,15 @@
   },
   {
     "topic": "REBO Bamboo vs. Traditional Cedar: Which Lasts Longer in Harsh Climates?",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "REBO Bamboo vs. Traditional Cedar: Which Lasts Longer in Harsh Climates?",
+    "slug": "https://www.gangsao.com/feed/27",
+    "filename": "rebo-bamboo-vs-traditional-cedar-harsh-climates.md",
+    "published": true,
+    "model": "gemini-4-hydrogen",
+    "publishedAt": "2026-12-07T07:57:33.416Z",
+    "image": "rebo-bamboo-vs-traditional-cedar-harsh-climates.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/ae88010a813628554da296930209e17b6672b016.jpg",
+    "imageSource": "flux-1-schnell"
   },
   {
     "topic": "Eva-Last Composite vs. Anos Bamboo: Which Material Offers the Best ROI?",

@@ -53,3 +53,16 @@
   > A wide 16:9 architectural photograph of a high-end modern residential deck overlooking the ocean, showcasing side-by-side installed panels of dark espresso and warm caramel thermo-treated bamboo decking, natural sunlight highlighting the dense parallel wood grain textures, stainless steel hidden clips, low-angle perspective, clean minimalist concrete and glass backdrop, ultra-sharp focus.
 
 ---
+## 2026-12-07 - REBO Bamboo vs. Traditional Cedar: Which Lasts Longer in Harsh Climates?
+
+- **Slug**: `rebo-bamboo-vs-traditional-cedar-harsh-climates`
+- **Post URL**: https://www.gangsao.com/feed/27
+- **Image Name**: `rebo-bamboo-vs-traditional-cedar-harsh-climates.jpg`
+- **Local Path**: `client/public/images/posts/rebo-bamboo-vs-traditional-cedar-harsh-climates.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/ae88010a813628554da296930209e17b6672b016.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle architectural photograph in 16:9 widescreen format showing a modern coastal cliffside terrace split down the center to compare dark caramelized REBO strand-woven bamboo decking on the left with warm reddish-brown Western Red Cedar planks on the right, displaying crisp grain texture, fine rain droplets on the surface, black stainless hidden fasteners, and sleek dark metal railings overlooking misty ocean cliffs under soft overcast daylight, captured from a low three-quarter perspective with sharp foreground detail and a clean small architectural plaque reading REBO Bamboo on the left side.
+
+---
