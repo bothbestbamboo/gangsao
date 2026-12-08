@@ -66,3 +66,16 @@
   > Wide-angle architectural photograph in 16:9 widescreen format showing a modern coastal cliffside terrace split down the center to compare dark caramelized REBO strand-woven bamboo decking on the left with warm reddish-brown Western Red Cedar planks on the right, displaying crisp grain texture, fine rain droplets on the surface, black stainless hidden fasteners, and sleek dark metal railings overlooking misty ocean cliffs under soft overcast daylight, captured from a low three-quarter perspective with sharp foreground detail and a clean small architectural plaque reading REBO Bamboo on the left side.
 
 ---
+## 2026-12-08 - Eva-Last Composite vs. Anos Bamboo: Which Decking Delivers Better Long-Term ROI?
+
+- **Slug**: `eva-last-composite-vs-anos-bamboo-roi`
+- **Post URL**: https://www.gangsao.com/feed/28
+- **Image Name**: `eva-last-composite-vs-anos-bamboo-roi.jpg`
+- **Local Path**: `client/public/images/posts/eva-last-composite-vs-anos-bamboo-roi.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/fab0debaf39498b5758e3c01d9dddb5d0ed71cec.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > A 16:9 widescreen architectural photograph of a modern outdoor patio deck showcasing a clean side-by-side comparison of dark grey capped Eva-Last composite decking boards and warm espresso brown Anos strand-woven bamboo decking boards laid over an aluminum subframe, sunlit modern residential backyard setting with glass railings and lush greenery, late afternoon golden hour lighting casting crisp shadows that highlight the wood-grain embossing on the composite and the dense natural fibrous texture of the bamboo, wide-angle low three-quarter camera perspective, sharp focus, clean minimalist composition with subtle natural sample labels reading Eva-Last and Anos Bamboo resting neatly on the corner of the boards.
+
+---
