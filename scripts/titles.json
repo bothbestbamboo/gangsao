@@ -82,12 +82,15 @@
   },
   {
     "topic": "CaliFloors vs. Trex: Why More Homeowners Are Switching to Solid Bamboo Decking",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "CaliFloors vs. Trex: Why Homeowners Are Choosing Solid Bamboo Over Composite Decking",
+    "slug": "https://www.gangsao.com/feed/29",
+    "filename": "califloors-vs-trex-solid-bamboo-decking-comparison.md",
+    "published": true,
+    "model": "gemini-3.8-flash",
+    "publishedAt": "2026-12-09T11:13:33.999Z",
+    "image": "califloors-vs-trex-solid-bamboo-decking-comparison.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/a87005fe016c97d27ee26342a227f4431ad9d9e5.jpg",
+    "imageSource": "flux-1-schnell"
   },
   {
     "topic": "A Contractor's Take: DeckGuardian Shares the Top 5 Reasons to Choose Bamboo Decking",

@@ -79,3 +79,16 @@
   > A 16:9 widescreen architectural photograph of a modern outdoor patio deck showcasing a clean side-by-side comparison of dark grey capped Eva-Last composite decking boards and warm espresso brown Anos strand-woven bamboo decking boards laid over an aluminum subframe, sunlit modern residential backyard setting with glass railings and lush greenery, late afternoon golden hour lighting casting crisp shadows that highlight the wood-grain embossing on the composite and the dense natural fibrous texture of the bamboo, wide-angle low three-quarter camera perspective, sharp focus, clean minimalist composition with subtle natural sample labels reading Eva-Last and Anos Bamboo resting neatly on the corner of the boards.
 
 ---
+## 2026-12-09 - CaliFloors vs. Trex: Why Homeowners Are Choosing Solid Bamboo Over Composite Decking
+
+- **Slug**: `califloors-vs-trex-solid-bamboo-decking-comparison`
+- **Post URL**: https://www.gangsao.com/feed/29
+- **Image Name**: `califloors-vs-trex-solid-bamboo-decking-comparison.jpg`
+- **Local Path**: `client/public/images/posts/califloors-vs-trex-solid-bamboo-decking-comparison.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/a87005fe016c97d27ee26342a227f4431ad9d9e5.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > A wide 16:9 architectural photograph of a modern residential patio featuring rich, amber-toned solid strand bamboo decking seamlessly adjoining a minimalist glass railing, with warm natural sunlight casting clean linear shadows, highlighting the dense natural grain texture of the boards next to a manicured garden.
+
+---
