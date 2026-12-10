@@ -94,12 +94,15 @@
   },
   {
     "topic": "A Contractor's Take: DeckGuardian Shares the Top 5 Reasons to Choose Bamboo Decking",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "Bamboo Decking: Top 5 Reasons a Contractor Chooses DeckGuardian",
+    "slug": "https://www.gangsao.com/feed/30",
+    "filename": "bamboo-decking-top-5-reasons-contractor-deckguardian.md",
+    "published": true,
+    "model": "deepseek-flash",
+    "publishedAt": "2026-12-10T14:23:27.199Z",
+    "image": "bamboo-decking-top-5-reasons-contractor-deckguardian.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/a8d204726e5515aba95a25ea843e89d08bd4316b.jpg",
+    "imageSource": "flux-1-schnell"
   },
   {
     "topic": "The Dunn Lumber Guide: Everything You Must Know Before Buying Bamboo Decking",
