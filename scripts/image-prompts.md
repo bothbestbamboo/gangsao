@@ -105,3 +105,16 @@
   > A 16:9 widescreen editorial photograph of a professional contractor in a charcoal work shirt and knee pads kneeling on a partly finished outdoor deck, driving a hidden stainless clip into a strand-woven bamboo decking board with a cordless driver, the dense linear bamboo grain and warm carbonized brown tone visible in raking late afternoon sunlight, half the deck still open aluminum joists with joist tape, a suburban backyard with a mature maple and a low stone planter softly blurred behind, low three-quarter camera angle at board level, shallow depth of field, crisp texture detail, clean uncluttered composition with strong lead lines from the board gaps, subtle DeckGuardian text printed on a board end tag, natural warm color grading, high dynamic range, no clutter and no people in the background
 
 ---
+## 2026-12-11 - Bamboo Decking Buying Guide: Dunn Lumber Standards, Specs, and Climate Trade-Offs
+
+- **Slug**: `dunn-lumber-bamboo-decking-buying-guide`
+- **Post URL**: https://www.gangsao.com/feed/31
+- **Image Name**: `dunn-lumber-bamboo-decking-buying-guide.jpg`
+- **Local Path**: `client/public/images/posts/dunn-lumber-bamboo-decking-buying-guide.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/8b9110fd9a040a2e81a6e8bff5f95e59f62f8165.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > A crisp architectural wide-angle photograph of a newly built modern residential deck crafted from rich caramelized strand-woven bamboo decking boards with clean hidden-fastener shadow lines, set beside a Pacific Northwest cedar-and-glass home surrounded by tall evergreens under soft overcast morning daylight, showing fine compressed fiber texture, brushed stainless steel railing hardware, clean drainage gaps, and a neat sample board stamped DUNN LUMBER BAMBOO SPEC resting on a carpenter sawhorse in the foreground corner, 16:9 widescreen horizontal composition, natural lighting, sharp architectural detail.
+
+---

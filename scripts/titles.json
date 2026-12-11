@@ -106,12 +106,15 @@
   },
   {
     "topic": "The Dunn Lumber Guide: Everything You Must Know Before Buying Bamboo Decking",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "Bamboo Decking Buying Guide: Dunn Lumber Standards, Specs, and Climate Trade-Offs",
+    "slug": "https://www.gangsao.com/feed/31",
+    "filename": "dunn-lumber-bamboo-decking-buying-guide.md",
+    "published": true,
+    "model": "gemini-4-hydrogen",
+    "publishedAt": "2026-12-11T14:58:11.614Z",
+    "image": "dunn-lumber-bamboo-decking-buying-guide.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/8b9110fd9a040a2e81a6e8bff5f95e59f62f8165.jpg",
+    "imageSource": "flux-1-schnell"
   },
   {
     "topic": "Expert Advice from Lee Roy Jordan Lumber: Is Bamboo Decking Right for Intense Southern Heat?",
