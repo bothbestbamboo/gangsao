@@ -118,3 +118,16 @@
   > A crisp architectural wide-angle photograph of a newly built modern residential deck crafted from rich caramelized strand-woven bamboo decking boards with clean hidden-fastener shadow lines, set beside a Pacific Northwest cedar-and-glass home surrounded by tall evergreens under soft overcast morning daylight, showing fine compressed fiber texture, brushed stainless steel railing hardware, clean drainage gaps, and a neat sample board stamped DUNN LUMBER BAMBOO SPEC resting on a carpenter sawhorse in the foreground corner, 16:9 widescreen horizontal composition, natural lighting, sharp architectural detail.
 
 ---
+## 2026-12-12 - Bamboo Decking in Intense Southern Heat: Expert Advice from Lee Roy Jordan Lumber
+
+- **Slug**: `bamboo-decking-southern-heat-lee-roy-jordan-lumber`
+- **Post URL**: https://www.gangsao.com/feed/32
+- **Image Name**: `bamboo-decking-southern-heat-lee-roy-jordan-lumber.jpg`
+- **Local Path**: `client/public/images/posts/bamboo-decking-southern-heat-lee-roy-jordan-lumber.jpg`
+- **Cover URL**: https://www.gangsao.com/api/blob/images/5f8082778459654be66d03f2efbfcc1b21f935b9.jpg
+- **Image Source**: `flux-1-schnell`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide architectural photograph of a luxury Southern coastal backyard patio featuring rich dark brown thermo-treated strand-woven bamboo decking surrounding a sunlit swimming pool, palm trees and lush subtropical greenery in the background, warm golden afternoon sunlight casting crisp shadows across the grooved bamboo grain texture, subtle Lee Roy Jordan Lumber outdoor showroom signboard cleanly integrated on a timber pergola post, shot at eye level with a 24mm wide-angle lens, natural color grading, ultra-sharp architectural composition., 16:9 widescreen aspect ratio, landscape editorial framing
+
+---

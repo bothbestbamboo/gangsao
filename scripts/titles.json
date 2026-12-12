@@ -118,11 +118,14 @@
   },
   {
     "topic": "Expert Advice from Lee Roy Jordan Lumber: Is Bamboo Decking Right for Intense Southern Heat?",
-    "title": "",
-    "slug": "",
-    "filename": "",
-    "published": false,
-    "model": "",
-    "publishedAt": ""
+    "title": "Bamboo Decking in Intense Southern Heat: Expert Advice from Lee Roy Jordan Lumber",
+    "slug": "https://www.gangsao.com/feed/32",
+    "filename": "bamboo-decking-southern-heat-lee-roy-jordan-lumber.md",
+    "published": true,
+    "model": "gemini-4-hydrogen",
+    "publishedAt": "2026-12-12T14:43:43.507Z",
+    "image": "bamboo-decking-southern-heat-lee-roy-jordan-lumber.jpg",
+    "coverUrl": "https://www.gangsao.com/api/blob/images/5f8082778459654be66d03f2efbfcc1b21f935b9.jpg",
+    "imageSource": "flux-1-schnell"
   }
 ]
