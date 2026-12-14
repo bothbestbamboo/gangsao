@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync, spawn } from 'node:child_process';
-import { chromium } from 'playwright';
+import { chromium } from 'file:///D:/gemini-auto-polish/node_modules/playwright/index.mjs';
 
 // ================= 1. 站点配置 =================
 const SITE_DOMAIN = ['www', 'gangsao', 'com'].join('.');
@@ -12,6 +12,7 @@ const GIT_BRANCH = 'main';
 
 const GEMINI_PROFILE_DIR = 'D:\\gemini-auto-polish\\gemini-profile';
 const GEMINI_URL = 'https://' + 'gemini.google.com/app';
+const DEBUG_RAW_PATH = 'D:\\gemini-auto-polish\\logs\\gangsao-debug-raw.txt';
 
 const ROOT_DIR = process.cwd();
 const TITLES_FILE = path.join(ROOT_DIR, 'scripts', 'titles.json');
@@ -125,7 +126,7 @@ function repairCorruptedSymbols(text) {
 }
 
 function sanitizeMarkdown(md) {
-  let clean = repairCorruptedSymbols(md)
+  return repairCorruptedSymbols(md)
     .replace(/\r\n/g, '\n')
     .replace(/^#\s+.*$/m, '')
     .replace(/^####+\s+(.+)$/gm, '**$1**')
@@ -142,8 +143,6 @@ function sanitizeMarkdown(md) {
     .replace(/\belevate\b/gi, 'improve')
     .replace(/\btransform\b/gi, 'upgrade')
     .trim();
-
-  return clean;
 }
 
 function normalizeTags(rawTags) {
@@ -182,6 +181,13 @@ function createPlaceholderImage(imageFilename) {
   const now = new Date();
   fs.utimesSync(destPath, now, now);
   console.log(`[占位封面] ${placeholderMatch} -> client/public/images/posts/${imageFilename}`);
+}
+
+function saveDebugRaw(rawText) {
+  try {
+    fs.mkdirSync(path.dirname(DEBUG_RAW_PATH), { recursive: true });
+    fs.writeFileSync(DEBUG_RAW_PATH, String(rawText || ''), 'utf-8');
+  } catch (_) {}
 }
 
 // ================= 3. 连接已登录的网页版 Gemini (9222 端口) =================
@@ -228,6 +234,9 @@ function readClipboardText() {
   }
 }
 
+const QUOTA_BANNER_REGEX =
+  /已达到上限|额度将于|额度.*重置|reached your.*limit|limit resets|too many requests/i;
+
 async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
   const endpoint = await ensureDedicatedChrome();
   const browser = await chromium.connectOverCDP(endpoint);
@@ -259,6 +268,9 @@ async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
     }
     if (!inputBox) throw new Error('未找到网页版 Gemini 输入框。');
 
+    const respSelector = 'model-response, [data-message-author-role="model"]';
+    const prevRespCount = await page.locator(respSelector).count();
+
     await inputBox.click();
     await inputBox.fill(prompt).catch(async () => {
       await page.keyboard.insertText(prompt);
@@ -272,42 +284,116 @@ async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
       await page.keyboard.press('Enter');
     }
 
-    console.log('[网页版 Gemini] 提示词已发送，等待生成（约 30~120 秒）...');
-    await page.waitForTimeout(15000);
+    console.log('[网页版 Gemini] 提示词已发送，等待思考与生成（最长 5 分钟）...');
+    await page.waitForTimeout(10000);
 
     const startTime = Date.now();
+    const maxWaitMs = 300000;
     let lastCodeText = '';
+    let lastPlainText = '';
     let stableRounds = 0;
+    let idleNoCodeRounds = 0;
 
-    while (Date.now() - startTime < 240000) {
+    while (Date.now() - startTime < maxWaitMs) {
       await page.waitForTimeout(3000);
+
+      // 检测是否仍在思考或流式生成（有停止按钮说明尚未完成）
+      const stopBtn = page
+        .locator('button[aria-label*="Stop"], button[aria-label*="停止"], button[aria-label*="Cancel"]')
+        .last();
+      const isGenerating =
+        (await stopBtn.count()) > 0 && (await stopBtn.isVisible().catch(() => false));
+
+      const respCount = await page.locator(respSelector).count();
+      if (respCount <= prevRespCount) {
+        // 如果超过 20 秒仍未出现 AI 回复，检查是不是主号触达上限
+        if (!isGenerating && Date.now() - startTime > 20000) {
+          const pageTxt = await page.locator('body').innerText().catch(() => '');
+          const cleanTxt = pageTxt.replace(prompt, '');
+          if (QUOTA_BANNER_REGEX.test(cleanTxt)) {
+            throw new Error('主号网页版 Gemini 已达到额度上限，请等待额度重置后再试。');
+          }
+        }
+        continue;
+      }
+
+      const lastResp = page.locator(respSelector).last();
+
+      // 仅在 AI 回复容器内查找 JSON 代码块，彻底隔离用户提示词
       let currentCodeText = '';
-      const codeCount = await page.locator('pre code, code').count();
+      const codeBlocks = lastResp.locator('pre code');
+      const codeCount = await codeBlocks.count();
       if (codeCount > 0) {
-        currentCodeText = (await page.locator('pre code, code').nth(codeCount - 1).innerText().catch(() => '')).trim();
+        for (let i = codeCount - 1; i >= 0; i--) {
+          const txt = (await codeBlocks.nth(i).innerText().catch(() => '')).trim();
+          if (txt.includes(requiredMarker) && txt.includes('"title"')) {
+            currentCodeText = txt;
+            break;
+          }
+        }
       }
-      if (!currentCodeText) {
-        const bodyText = (await page.locator('body').innerText().catch(() => '')).trim();
-        if (bodyText.includes(requiredMarker)) currentCodeText = bodyText;
+
+      const respPlainText = (await lastResp.innerText().catch(() => '')).trim();
+      if (!currentCodeText && respPlainText.includes(requiredMarker) && respPlainText.includes('"title"')) {
+        currentCodeText = respPlainText;
       }
-      if (currentCodeText.length > 300 && currentCodeText === lastCodeText) {
-        stableRounds += 1;
-        if (stableRounds >= 3) break;
-      } else {
-        lastCodeText = currentCodeText;
-        stableRounds = 0;
+
+      if (currentCodeText.length > 600) {
+        if (!isGenerating && currentCodeText === lastCodeText) {
+          stableRounds += 1;
+          if (stableRounds >= 2) break;
+        } else {
+          lastCodeText = currentCodeText;
+          stableRounds = 0;
+        }
+        idleNoCodeRounds = 0;
+      } else if (!isGenerating && respPlainText.length > 0 && Date.now() - startTime > 25000) {
+        if (respPlainText === lastPlainText) {
+          idleNoCodeRounds += 1;
+          if (idleNoCodeRounds >= 4) {
+            lastCodeText = respPlainText;
+            break;
+          }
+        } else {
+          lastPlainText = respPlainText;
+          idleNoCodeRounds = 0;
+        }
       }
     }
 
-    const copyBtn = page.locator('button[aria-label*="Copy"], button[aria-label*="复制"]').last();
+    const lastResp = page.locator(respSelector).last();
+
+    // 优先点击 AI 回复代码块内的复制按钮（绝不点到用户提示词区域的按钮）
+    const copyBtn = lastResp
+      .locator(
+        'code-block button[aria-label*="Copy"], code-block button[aria-label*="复制"], button[aria-label*="Copy code"], button[aria-label*="复制代码"], button[aria-label*="Copy"], button[aria-label*="复制"]'
+      )
+      .first();
+
     if ((await copyBtn.count()) > 0 && (await copyBtn.isVisible().catch(() => false))) {
       await copyBtn.click().catch(() => {});
       await page.waitForTimeout(500);
       const clipText = readClipboardText();
-      if (clipText && clipText.includes(requiredMarker)) return clipText;
+      if (
+        clipText &&
+        clipText.length > 600 &&
+        clipText.includes(requiredMarker) &&
+        !clipText.includes('seo-friendly-kebab-case-slug')
+      ) {
+        console.log('[网页版 Gemini] 已通过 AI 回复复制按钮获取完整 JSON！');
+        return clipText;
+      }
     }
-    if (lastCodeText && lastCodeText.includes(requiredMarker)) return lastCodeText;
-    throw new Error('未能从网页版 Gemini 提取到有效 JSON。');
+
+    if (lastCodeText && lastCodeText.includes(requiredMarker) && !lastCodeText.includes('seo-friendly-kebab-case-slug')) {
+      console.log('[网页版 Gemini] 已从 AI 回复代码块获取完整 JSON！');
+      return lastCodeText;
+    }
+
+    const fallbackRespText = (await lastResp.innerText().catch(() => '')).trim();
+    saveDebugRaw(fallbackRespText || lastCodeText);
+    const preview = (fallbackRespText || lastCodeText || '空响应').replace(/\s+/g, ' ').slice(0, 160);
+    throw new Error(`AI 未返回有效文章 JSON（已写入调试日志）。回复片段: ${preview}`);
   } finally {
     if (page) await page.close().catch(() => {});
     await browser.close().catch(() => {});
@@ -315,7 +401,10 @@ async function requestGeminiWeb(prompt, requiredMarker = '"content"') {
 }
 
 function extractJsonObject(rawText) {
-  let cleaned = rawText.replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
+  let cleaned = String(rawText || '')
+    .replace(/^```(?:json)?\s*/i, '')
+    .replace(/\s*```$/i, '')
+    .trim();
   const firstBrace = cleaned.indexOf('{');
   const lastBrace = cleaned.lastIndexOf('}');
   if (firstBrace !== -1 && lastBrace > firstBrace) cleaned = cleaned.slice(firstBrace, lastBrace + 1);
@@ -345,7 +434,7 @@ STRICT RULES:
 8. Cover Image Prompt: Write ONE single-line English prompt for a 16:9 widescreen architectural cover photograph matching the post (subtle relevant brand text or sample board allowed). Do NOT embed images inside "content".
 
 CRITICAL OUTPUT RULE:
-Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text:
+Output ONLY a single valid JSON code block (\`\`\`json ... \`\`\`) with NO extra text before or after:
 {
   "title": "Keyword-first optimized English title",
   "slug": "seo-friendly-kebab-case-slug",
@@ -491,19 +580,23 @@ async function main() {
 
   let parsed = null;
   for (let attempt = 1; attempt <= 2; attempt++) {
+    let rawText = '';
     try {
       console.log(`[网页版 Gemini] 第 ${attempt}/2 次尝试...`);
-      const rawText = await requestGeminiWeb(prompt, '"content"');
+      rawText = await requestGeminiWeb(prompt, '"content"');
       const obj = extractJsonObject(rawText);
       if (!obj.title || !obj.content || obj.content.trim().length < 500) {
-        throw new Error('JSON 缺少 title/content 或正文过短');
+        saveDebugRaw(rawText);
+        throw new Error(`JSON 缺少 title/content 或正文过短（实际长度: ${String(obj.content || '').trim().length}）`);
       }
       if (String(obj.slug || '').includes('seo-friendly-kebab-case-slug')) {
+        saveDebugRaw(rawText);
         throw new Error('检测到模板占位词');
       }
       parsed = obj;
       break;
     } catch (err) {
+      if (rawText) saveDebugRaw(rawText);
       console.warn(`[网页版 Gemini] 第 ${attempt} 次失败: ${err.message}`);
     }
   }
@@ -535,7 +628,6 @@ async function main() {
   // 1. 生成本地占位封面图，供 auto-images.mjs 后续统一替换为 1024x576 高清真图
   createPlaceholderImage(imageFilename);
 
-  // 使用站点静态路径作为封面 URL：当 auto-images.mjs 替换本地图并推送后，Rin 线上文章自动生效
   const coverUrl = 'https://' + SITE_DOMAIN + PUBLIC_IMAGE_PREFIX + imageFilename;
 
   // 2. 发布到 Rin 线上数据库
@@ -567,7 +659,7 @@ async function main() {
   ].join('\n');
   fs.writeFileSync(backupPath, backupContent, 'utf-8');
 
-  // 4. 追加生图提示词至 scripts/image-prompts.md（与 auto-images.mjs 完全兼容）
+  // 4. 追加生图提示词至 scripts/image-prompts.md
   if (!fs.existsSync(IMAGE_PROMPTS_FILE)) {
     fs.writeFileSync(
       IMAGE_PROMPTS_FILE,
