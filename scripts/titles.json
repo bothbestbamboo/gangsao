@@ -142,7 +142,15 @@
   },
   {
     "topic": "Timber Town Debates: The Real Pros and Cons of Upgrading to Bamboo Decking",
-    "published": false
+    "title": "Bamboo Decking Pros and Cons: Timber Town Debates on Upgrading Outdoor Decks",
+    "slug": "https://www.gangsao.com/feed/34",
+    "filename": "bamboo-decking-pros-and-cons-timber-town-debates.md",
+    "image": "bamboo-decking-pros-and-cons-timber-town-debates.jpg",
+    "coverUrl": "https://www.gangsao.com/images/posts/bamboo-decking-pros-and-cons-timber-town-debates.jpg",
+    "imageSource": "placeholder.jpg",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-14T18:12:17.550Z"
   },
   {
     "topic": "HDG Building Materials Spotlight: Commercial-Grade Bamboo Decking for Residential Homes",
