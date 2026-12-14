@@ -131,3 +131,16 @@
   > Wide architectural photograph of a luxury Southern coastal backyard patio featuring rich dark brown thermo-treated strand-woven bamboo decking surrounding a sunlit swimming pool, palm trees and lush subtropical greenery in the background, warm golden afternoon sunlight casting crisp shadows across the grooved bamboo grain texture, subtle Lee Roy Jordan Lumber outdoor showroom signboard cleanly integrated on a timber pergola post, shot at eye level with a 24mm wide-angle lens, natural color grading, ultra-sharp architectural composition., 16:9 widescreen aspect ratio, landscape editorial framing
 
 ---
+## 2026-12-14 - Bamboo Decking for Fire-Prone Regions: Golden State Lumber Highlights
+
+- **Slug**: `bamboo-decking-fire-prone-regions-golden-state-lumber`
+- **Post URL**: https://www.gangsao.com/feed/33
+- **Image Name**: `bamboo-decking-fire-prone-regions-golden-state-lumber.jpg`
+- **Local Path**: `client/public/images/posts/bamboo-decking-fire-prone-regions-golden-state-lumber.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/bamboo-decking-fire-prone-regions-golden-state-lumber.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Ultra-sharp 16:9 widescreen architectural photograph of a modern California hillside residence featuring a rich espresso thermally modified strand-woven bamboo deck overlooking golden oak foothills and defensible gravel perimeter landscaping during late afternoon sun, sleek matte black steel railings, neatly arranged strand-woven bamboo decking sample boards resting on a concrete bench in the foreground with subtle clean laser-etched Golden State Lumber lettering, authentic natural grain texture, crisp shadows, shot on a 24mm architectural tilt-shift lens, editorial photography.
+
+---
