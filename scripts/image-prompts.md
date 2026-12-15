@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-10 - Bamboo Decking: Top 5 Reasons a Contractor Chooses DeckGuardian
-
-- **Slug**: `bamboo-decking-top-5-reasons-contractor-deckguardian`
-- **Post URL**: https://www.gangsao.com/feed/30
-- **Image Name**: `bamboo-decking-top-5-reasons-contractor-deckguardian.jpg`
-- **Local Path**: `client/public/images/posts/bamboo-decking-top-5-reasons-contractor-deckguardian.jpg`
-- **Cover URL**: https://www.gangsao.com/api/blob/images/a8d204726e5515aba95a25ea843e89d08bd4316b.jpg
-- **Image Source**: `flux-1-schnell`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > A 16:9 widescreen editorial photograph of a professional contractor in a charcoal work shirt and knee pads kneeling on a partly finished outdoor deck, driving a hidden stainless clip into a strand-woven bamboo decking board with a cordless driver, the dense linear bamboo grain and warm carbonized brown tone visible in raking late afternoon sunlight, half the deck still open aluminum joists with joist tape, a suburban backyard with a mature maple and a low stone planter softly blurred behind, low three-quarter camera angle at board level, shallow depth of field, crisp texture detail, clean uncluttered composition with strong lead lines from the board gaps, subtle DeckGuardian text printed on a board end tag, natural warm color grading, high dynamic range, no clutter and no people in the background
-
----
-
 ## 2026-12-11 - Bamboo Decking Buying Guide: Dunn Lumber Standards, Specs, and Climate Trade-Offs
 
 - **Slug**: `dunn-lumber-bamboo-decking-buying-guide`
@@ -57,6 +43,7 @@
   > Ultra-sharp 16:9 widescreen architectural photograph of a modern California hillside residence featuring a rich espresso thermally modified strand-woven bamboo deck overlooking golden oak foothills and defensible gravel perimeter landscaping during late afternoon sun, sleek matte black steel railings, neatly arranged strand-woven bamboo decking sample boards resting on a concrete bench in the foreground with subtle clean laser-etched Golden State Lumber lettering, authentic natural grain texture, crisp shadows, shot on a 24mm architectural tilt-shift lens, editorial photography.
 
 ---
+
 ## 2026-12-14 - Bamboo Decking Pros and Cons: Timber Town Debates on Upgrading Outdoor Decks
 
 - **Slug**: `bamboo-decking-pros-and-cons-timber-town-debates`
