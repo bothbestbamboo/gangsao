@@ -3,3 +3,4 @@ Disallow: /writing/
 
 User-agent: *
 Allow: /
+Sitemap: https://www.gangsao.com/sitemap-all.xml
