@@ -57,3 +57,16 @@
   > Architectural 16:9 widescreen photograph of a modern residential backyard patio built with rich deep-carbonized grooved strand woven bamboo decking boards, warm late-afternoon sunlight casting crisp shadows across timber pergola beams and glass sliding doors, subtle clean architectural sample board resting on a travertine step with small crisp serif text reading HDG Commercial Bamboo Decking, ultra-sharp editorial photography, natural color grading.
 
 ---
+## 2026-12-16 - Where to Buy Bamboo Decking Online: DecksGo Sourcing Guide
+
+- **Slug**: `where-to-buy-bamboo-decking-online-decksgo-sourcing-guide`
+- **Post URL**: https://www.gangsao.com/feed/36
+- **Image Name**: `where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg`
+- **Local Path**: `client/public/images/posts/where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Widescreen 16:9 architectural photograph of a modern coastal residential terrace built with dark carbonized strand-woven bamboo decking boards, featuring three sample board swatches labeled DecksGo in subtle embossed lettering resting on an outdoor teak table at golden hour, crisp natural lighting, shallow depth of field, high-resolution architectural photography.
+
+---
