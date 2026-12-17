@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-12 - Bamboo Decking in Intense Southern Heat: Expert Advice from Lee Roy Jordan Lumber
-
-- **Slug**: `bamboo-decking-southern-heat-lee-roy-jordan-lumber`
-- **Post URL**: https://www.gangsao.com/feed/32
-- **Image Name**: `bamboo-decking-southern-heat-lee-roy-jordan-lumber.jpg`
-- **Local Path**: `client/public/images/posts/bamboo-decking-southern-heat-lee-roy-jordan-lumber.jpg`
-- **Cover URL**: https://www.gangsao.com/api/blob/images/5f8082778459654be66d03f2efbfcc1b21f935b9.jpg
-- **Image Source**: `flux-1-schnell`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Wide architectural photograph of a luxury Southern coastal backyard patio featuring rich dark brown thermo-treated strand-woven bamboo decking surrounding a sunlit swimming pool, palm trees and lush subtropical greenery in the background, warm golden afternoon sunlight casting crisp shadows across the grooved bamboo grain texture, subtle Lee Roy Jordan Lumber outdoor showroom signboard cleanly integrated on a timber pergola post, shot at eye level with a 24mm wide-angle lens, natural color grading, ultra-sharp architectural composition., 16:9 widescreen aspect ratio, landscape editorial framing
-
----
-
 ## 2026-12-14 - Bamboo Decking for Fire-Prone Regions: Golden State Lumber Highlights
 
 - **Slug**: `bamboo-decking-fire-prone-regions-golden-state-lumber`
@@ -57,6 +43,7 @@
   > Architectural 16:9 widescreen photograph of a modern residential backyard patio built with rich deep-carbonized grooved strand woven bamboo decking boards, warm late-afternoon sunlight casting crisp shadows across timber pergola beams and glass sliding doors, subtle clean architectural sample board resting on a travertine step with small crisp serif text reading HDG Commercial Bamboo Decking, ultra-sharp editorial photography, natural color grading.
 
 ---
+
 ## 2026-12-16 - Where to Buy Bamboo Decking Online: DecksGo Sourcing Guide
 
 - **Slug**: `where-to-buy-bamboo-decking-online-decksgo-sourcing-guide`
