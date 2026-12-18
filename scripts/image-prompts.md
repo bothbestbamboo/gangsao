@@ -57,3 +57,16 @@
   > Widescreen 16:9 architectural photograph of a modern coastal residential terrace built with dark carbonized strand-woven bamboo decking boards, featuring three sample board swatches labeled DecksGo in subtle embossed lettering resting on an outdoor teak table at golden hour, crisp natural lighting, shallow depth of field, high-resolution architectural photography.
 
 ---
+## 2026-12-18 - Bamboo Decking Hidden Costs: What Dunn Lumber Wants You to Know Before You Buy
+
+- **Slug**: `bamboo-decking-hidden-costs-dunn-lumber-before-you-buy`
+- **Post URL**: https://www.gangsao.com/feed/37
+- **Image Name**: `bamboo-decking-hidden-costs-dunn-lumber-before-you-buy.jpg`
+- **Local Path**: `client/public/images/posts/bamboo-decking-hidden-costs-dunn-lumber-before-you-buy.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/bamboo-decking-hidden-costs-dunn-lumber-before-you-buy.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > 16:9 widescreen architectural exterior photograph of a modern Pacific Northwest residence featuring a newly built dark espresso strand-woven bamboo deck overlooking evergreens in soft overcast daylight, with a clean timber sample board displaying bamboo decking profiles, stainless steel hidden clips, and subtle embossed gangsao.com typography resting on the foreground step, ultra-sharp architectural photography, natural color grading, shallow depth of field.
+
+---
