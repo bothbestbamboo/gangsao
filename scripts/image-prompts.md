@@ -43,3 +43,16 @@
   > 16:9 widescreen architectural exterior photograph of a modern Pacific Northwest residence featuring a newly built dark espresso strand-woven bamboo deck overlooking evergreens in soft overcast daylight, with a clean timber sample board displaying bamboo decking profiles, stainless steel hidden clips, and subtle embossed gangsao.com typography resting on the foreground step, ultra-sharp architectural photography, natural color grading, shallow depth of field.
 
 ---
+## 2026-12-19 - Zhuart Bamboo Decking Installation: 5 Common Mistakes to Avoid
+
+- **Slug**: `zhuart-bamboo-decking-installation-5-mistakes-to-avoid`
+- **Post URL**: https://www.gangsao.com/feed/38
+- **Image Name**: `zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg`
+- **Local Path**: `client/public/images/posts/zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural cover photograph of a contemporary waterfront residential terrace paved with rich Deep Charcoal thermally modified strand-woven bamboo decking, clean screw-free hidden-clip plank lines receding toward a minimalist concrete and glass pavilion at golden hour, showing uniform 5 mm edge drainage gaps and tight tongue-and-groove butt joints, with a neatly arranged bamboo sample kit and brushed stainless steel L-fastener and U-fastener clips beside a discrete matte stone plaque etched with ZHUART in the lower foreground corner, natural directional sunlight highlighting dense bamboo grain texture, shot on a 24mm architectural tilt-shift lens, f/8, razor-sharp detail, authentic editorial photography.
+
+---
