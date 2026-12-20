@@ -43,3 +43,16 @@
   > Wide-angle 16:9 architectural cover photograph of a contemporary waterfront residential terrace paved with rich Deep Charcoal thermally modified strand-woven bamboo decking, clean screw-free hidden-clip plank lines receding toward a minimalist concrete and glass pavilion at golden hour, showing uniform 5 mm edge drainage gaps and tight tongue-and-groove butt joints, with a neatly arranged bamboo sample kit and brushed stainless steel L-fastener and U-fastener clips beside a discrete matte stone plaque etched with ZHUART in the lower foreground corner, natural directional sunlight highlighting dense bamboo grain texture, shot on a 24mm architectural tilt-shift lens, f/8, razor-sharp detail, authentic editorial photography.
 
 ---
+## 2026-12-20 - REBO Bamboo Lifespan in Extreme Weather: How DeckGuardian Rates It
+
+- **Slug**: `rebo-bamboo-lifespan-extreme-weather-deckguardian-rating`
+- **Post URL**: https://www.gangsao.com/feed/39
+- **Image Name**: `rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.jpg`
+- **Local Path**: `client/public/images/posts/rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide 16:9 architectural cover photograph of a raised modern residential outdoor terrace built with rich dark deep-carbonized REBO strand-woven bamboo decking boards showing fine linear grain, subtle natural water beads after light rain, concealed stainless-steel gap spacing, and matte charcoal aluminum railings, overcast northern late-afternoon light reflecting off the crisp deck boards, a neat bamboo decking sample board resting on a concrete bench with clean subtle engraved text reading REBO D-Series, surrounding evergreen pines and coastal stone landscaping, shot on a 35mm architectural tilt-shift lens, realistic depth of field, high editorial realism, clean composition suitable for a building-materials journal cover
+
+---

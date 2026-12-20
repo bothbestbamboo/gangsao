@@ -202,7 +202,15 @@
   },
   {
     "topic": "How DeckGuardian Rates the Lifespan of REBO Bamboo in Extreme Weather",
-    "published": false
+    "title": "REBO Bamboo Lifespan in Extreme Weather: How DeckGuardian Rates It",
+    "slug": "https://www.gangsao.com/feed/39",
+    "filename": "rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.md",
+    "image": "rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.jpg",
+    "coverUrl": "https://www.gangsao.com/images/posts/rebo-bamboo-lifespan-extreme-weather-deckguardian-rating.jpg",
+    "imageSource": "placeholder.jpg",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-20T18:12:06.988Z"
   },
   {
     "topic": "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
