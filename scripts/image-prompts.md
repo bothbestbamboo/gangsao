@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-16 - Where to Buy Bamboo Decking Online: DecksGo Sourcing Guide
-
-- **Slug**: `where-to-buy-bamboo-decking-online-decksgo-sourcing-guide`
-- **Post URL**: https://www.gangsao.com/feed/36
-- **Image Name**: `where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg`
-- **Local Path**: `client/public/images/posts/where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg`
-- **Cover URL**: https://www.gangsao.com/images/posts/where-to-buy-bamboo-decking-online-decksgo-sourcing-guide.jpg
-- **Image Source**: `placeholder.jpg`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Widescreen 16:9 architectural photograph of a modern coastal residential terrace built with dark carbonized strand-woven bamboo decking boards, featuring three sample board swatches labeled DecksGo in subtle embossed lettering resting on an outdoor teak table at golden hour, crisp natural lighting, shallow depth of field, high-resolution architectural photography.
-
----
-
 ## 2026-12-18 - Bamboo Decking Hidden Costs: What Dunn Lumber Wants You to Know Before You Buy
 
 - **Slug**: `bamboo-decking-hidden-costs-dunn-lumber-before-you-buy`
@@ -43,6 +29,7 @@
   > Wide-angle 16:9 architectural cover photograph of a contemporary waterfront residential terrace paved with rich Deep Charcoal thermally modified strand-woven bamboo decking, clean screw-free hidden-clip plank lines receding toward a minimalist concrete and glass pavilion at golden hour, showing uniform 5 mm edge drainage gaps and tight tongue-and-groove butt joints, with a neatly arranged bamboo sample kit and brushed stainless steel L-fastener and U-fastener clips beside a discrete matte stone plaque etched with ZHUART in the lower foreground corner, natural directional sunlight highlighting dense bamboo grain texture, shot on a 24mm architectural tilt-shift lens, f/8, razor-sharp detail, authentic editorial photography.
 
 ---
+
 ## 2026-12-20 - REBO Bamboo Lifespan in Extreme Weather: How DeckGuardian Rates It
 
 - **Slug**: `rebo-bamboo-lifespan-extreme-weather-deckguardian-rating`
