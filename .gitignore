@@ -38,3 +38,6 @@ dist-ssr
 
 # Bun
 .bun/*
+scripts/titles.bak.json
+scripts/titles-preview.json
+scripts/auto-titles.log
