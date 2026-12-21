@@ -214,7 +214,15 @@
   },
   {
     "topic": "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
-    "published": false
+    "title": "DecksGo Installation Secrets: Ambooo Bamboo Deck Care Year-Round",
+    "slug": "https://www.gangsao.com/feed/40",
+    "filename": "decksgo-installation-secrets-ambooo-bamboo-deck-care.md",
+    "image": "decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg",
+    "coverUrl": "https://www.gangsao.com/images/posts/decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg",
+    "imageSource": "placeholder.jpg",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-21T18:12:18.810Z"
   },
   {
     "topic": "Fading, Warping, and Rot: How dassoXTR Solves the Biggest Decking Nightmares",

@@ -43,3 +43,16 @@
   > Wide 16:9 architectural cover photograph of a raised modern residential outdoor terrace built with rich dark deep-carbonized REBO strand-woven bamboo decking boards showing fine linear grain, subtle natural water beads after light rain, concealed stainless-steel gap spacing, and matte charcoal aluminum railings, overcast northern late-afternoon light reflecting off the crisp deck boards, a neat bamboo decking sample board resting on a concrete bench with clean subtle engraved text reading REBO D-Series, surrounding evergreen pines and coastal stone landscaping, shot on a 35mm architectural tilt-shift lens, realistic depth of field, high editorial realism, clean composition suitable for a building-materials journal cover
 
 ---
+## 2026-12-21 - DecksGo Installation Secrets: Ambooo Bamboo Deck Care Year-Round
+
+- **Slug**: `decksgo-installation-secrets-ambooo-bamboo-deck-care`
+- **Post URL**: https://www.gangsao.com/feed/40
+- **Image Name**: `decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg`
+- **Local Path**: `client/public/images/posts/decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Architectural 16:9 widescreen editorial photograph of a freshly built modern backyard terrace clad in rich caramel-brown Ambooo strand-woven bamboo decking, crisp uniform 5 mm shadow-line gaps with flush concealed stainless steel clip alignment, clean perimeter crushed-gravel drainage channel bordering a green lawn, warm cedar and off-white stucco home facade in the background, soft late-afternoon golden-hour lighting emphasizing dense bamboo grain and matte penetrating oil sheen, shot with a 24mm tilt-shift lens for sharp straight board perspective, a neat bamboo decking sample board resting on a corner stone bench displaying subtle laser-etched gangsao.com branding, photorealistic natural color palette, no floating graphic overlays or watermarks.
+
+---
