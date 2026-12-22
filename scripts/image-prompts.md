@@ -56,3 +56,16 @@
   > Architectural 16:9 widescreen editorial photograph of a freshly built modern backyard terrace clad in rich caramel-brown Ambooo strand-woven bamboo decking, crisp uniform 5 mm shadow-line gaps with flush concealed stainless steel clip alignment, clean perimeter crushed-gravel drainage channel bordering a green lawn, warm cedar and off-white stucco home facade in the background, soft late-afternoon golden-hour lighting emphasizing dense bamboo grain and matte penetrating oil sheen, shot with a 24mm tilt-shift lens for sharp straight board perspective, a neat bamboo decking sample board resting on a corner stone bench displaying subtle laser-etched gangsao.com branding, photorealistic natural color palette, no floating graphic overlays or watermarks.
 
 ---
+## 2026-12-22 - dassoXTR Fused Bamboo Decking: Solving Fading, Warping, and Rot
+
+- **Slug**: `dassoxtr-fused-bamboo-decking-fading-warping-rot`
+- **Post URL**: https://www.gangsao.com/feed/41
+- **Image Name**: `dassoxtr-fused-bamboo-decking-fading-warping-rot.jpg`
+- **Local Path**: `client/public/images/posts/dassoxtr-fused-bamboo-decking-fading-warping-rot.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/dassoxtr-fused-bamboo-decking-fading-warping-rot.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 widescreen architectural cover photograph of a modern commercial courtyard deck clad in rich dark espresso dassoXTR fused bamboo decking planks with crisp parallel linear grain and tight hidden-clip shadow gaps, soft overcast daylight after light rain showing natural water beading along lightly textured board edges, architectural concrete planter walls and a matte black steel pergola overhead, a neatly cut sample board resting on a stone bench showing ultra-dense strand-woven core fibers with subtle debossed dassoXTR edge branding, captured on a 24mm tilt-shift lens, realistic textures, muted natural palette, clean editorial composition, no overlaid graphics
+
+---
