@@ -57,3 +57,16 @@
   > Wide-angle 16:9 widescreen architectural cover photograph of a modern commercial courtyard deck clad in rich dark espresso dassoXTR fused bamboo decking planks with crisp parallel linear grain and tight hidden-clip shadow gaps, soft overcast daylight after light rain showing natural water beading along lightly textured board edges, architectural concrete planter walls and a matte black steel pergola overhead, a neatly cut sample board resting on a stone bench showing ultra-dense strand-woven core fibers with subtle debossed dassoXTR edge branding, captured on a 24mm tilt-shift lens, realistic textures, muted natural palette, clean editorial composition, no overlaid graphics
 
 ---
+## 2026-12-23 - Carbon Negative Backyards: How EcoGreenHaus Uses REBO Bamboo
+
+- **Slug**: `carbon-negative-backyards-ecogreenhaus-rebo-bamboo`
+- **Post URL**: https://www.gangsao.com/feed/42
+- **Image Name**: `carbon-negative-backyards-ecogreenhaus-rebo-bamboo.jpg`
+- **Local Path**: `client/public/images/posts/carbon-negative-backyards-ecogreenhaus-rebo-bamboo.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/carbon-negative-backyards-ecogreenhaus-rebo-bamboo.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Architectural 16:9 widescreen dusk photograph of a modern carbon negative backyard built around a minimalist timber-and-glass EcoGreenHaus residence, expansive warm dark-brown REBO strand-woven bamboo decking terrace with clean concealed fastener lines, matching vertical bamboo exterior wall cladding and pergola louvers, lush native drought-tolerant garden borders and permeable gravel drainage paths, natural golden-hour side lighting highlighting dense bamboo grain textures, foreground stone bench displaying two neat bamboo decking sample boards with subtle matte laser engravings reading "REBO Bamboo" and "gangsao.com", shot on a full-frame 24mm tilt-shift lens, realistic depth of field, balanced natural color grading, sharp architectural focus, no artificial CGI gloss.
+
+---

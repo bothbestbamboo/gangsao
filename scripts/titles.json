@@ -238,7 +238,15 @@
   },
   {
     "topic": "Carbon Negative Backyards: How EcoGreenHaus Utilizes REBO Bamboo for Green Building",
-    "published": false
+    "title": "Carbon Negative Backyards: How EcoGreenHaus Uses REBO Bamboo",
+    "slug": "https://www.gangsao.com/feed/42",
+    "filename": "carbon-negative-backyards-ecogreenhaus-rebo-bamboo.md",
+    "image": "carbon-negative-backyards-ecogreenhaus-rebo-bamboo.jpg",
+    "coverUrl": "https://www.gangsao.com/images/posts/carbon-negative-backyards-ecogreenhaus-rebo-bamboo.jpg",
+    "imageSource": "placeholder.jpg",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-23T18:12:48.980Z"
   },
   {
     "topic": "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
