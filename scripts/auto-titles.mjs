@@ -4,15 +4,22 @@ import { execSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 // ===== 核心配置（按需调整）=====
-const LOW_WATERMARK = 15;            // 待发布少于 15 条时触发补货
-const TARGET_ADD_COUNT = 5;          // 每次目标补充 5 条
-const CANDIDATE_COUNT = 12;          // 每轮让 Gemini 生成候选数
-const MAX_GENERATION_ROUNDS = 2;     // 最多补跑几轮
-const ENABLE_SEMANTIC_REVIEW = true; // 开启二次语义查重复核
-const AUTO_GIT_SYNC = true;          // 正式运行时自动 pull / commit / push
+const LOW_WATERMARK = 15;              // 待发布少于 15 条时触发补货
+const TARGET_ADD_COUNT = 5;            // 每次目标补充 5 条
+const CANDIDATE_COUNT = 12;            // 每轮让 Gemini 生成候选数
+const MAX_GENERATION_ROUNDS = 2;       // 最多补跑几轮
+const MAX_PROMPT_EXISTING_TITLES = 120;// 发给 Gemini 的历史标题上限（本地查重仍覆盖 100% 全量）
+const ENABLE_SEMANTIC_REVIEW = true;   // 开启二次语义查重复核
+const AUTO_GIT_SYNC = true;            // 正式运行时自动 pull / commit / push
 const GIT_BRANCH = 'main';
 // 无指定方向时，单批 5 条配额（A=露台主线, B=户外SPA, C=庭院光伏离网, D=户外/泳池房卫浴）
 const CATEGORY_QUOTA = { A: 2, B: 1, C: 1, D: 1 };
+const DEFAULT_BRIDGE_BY_CAT = {
+  A: 'gangsao-core',
+  B: 'xcspa',
+  C: 'hssolar',
+  D: 'chinabathtub',
+};
 const GEMINI_CLIENT_URL = 'file:///D:/gemini-auto-polish/gemini-web-client.mjs';
 // ===============================
 
@@ -142,7 +149,9 @@ function scanExistingTitles(titlesList) {
   const byKey = new Map();
 
   if (fs.existsSync(BACKUP_DIR)) {
-    const files = fs.readdirSync(BACKUP_DIR).filter((f) => /\.(md|mdx)$/i.test(f));
+    const files = fs
+      .readdirSync(BACKUP_DIR)
+      .filter((f) => /\.(md|mdx)$/i.test(f) && !/^_?index\.(md|mdx)$/i.test(f));
     for (const file of files) {
       const title = extractTitleFromMarkdown(fs.readFileSync(path.join(BACKUP_DIR, file), 'utf8'));
       if (title) {
@@ -152,15 +161,19 @@ function scanExistingTitles(titlesList) {
   }
 
   let pendingCount = 0;
+  const pendingTitles = [];
   titlesList.forEach((row, idx) => {
     const pending = isTaskPending(row);
-    if (pending) pendingCount++;
-
     const rowFilename = String(row.filename || '').trim();
     const rowTitle = String(row.title || '').trim();
     const rowTopic = String(row.topic || '').trim();
-    const existing = rowFilename ? byKey.get(rowFilename) : null;
 
+    if (pending) {
+      pendingCount++;
+      if (rowTitle || rowTopic) pendingTitles.push(rowTitle || rowTopic);
+    }
+
+    const existing = rowFilename ? byKey.get(rowFilename) : null;
     if (existing) {
       if (rowTitle && !existing.finalTitle) existing.finalTitle = rowTitle;
       if (rowTopic && rowTopic !== existing.finalTitle) existing.topic = rowTopic;
@@ -186,8 +199,27 @@ function scanExistingTitles(titlesList) {
   return {
     entries: Array.from(byKey.values()),
     dedupTitles: Array.from(dedupSet),
+    pendingTitles,
     pendingCount,
   };
+}
+
+function selectTitlesForPrompt(rollingTitles, priorityTitles, maxCount) {
+  if (rollingTitles.length <= maxCount) return rollingTitles;
+
+  const picked = [];
+  const seen = new Set();
+  const add = (t) => {
+    if (!t || seen.has(t) || picked.length >= maxCount) return;
+    seen.add(t);
+    picked.push(t);
+  };
+
+  for (const t of priorityTitles) add(t);
+  for (let i = rollingTitles.length - 1; i >= 0 && picked.length < maxCount; i--) {
+    add(rollingTitles[i]);
+  }
+  return picked;
 }
 
 function saveExistingSnapshot(scanResult) {
@@ -229,20 +261,29 @@ function loadDirections() {
   }
 }
 
-function buildGenerationPrompt({ template, dedupTitles, coveredBrands, activeDirection, candidateCount, targetCount }) {
+function buildGenerationPrompt({ template, promptTitles, coveredBrands, activeDirection, candidateCount, targetCount }) {
   const extraDirection = activeDirection
-    ? `请优先围绕以下新选题方向规划（如该方向不足以撑起全部候选，可少量结合 A–D 分类拉开差异）：\n- 方向内容：${activeDirection.direction}\n- 目标市场：${activeDirection.targetMarket || 'Global'}`
-    : '本次无额外指定方向，请严格按 A（户外露台主线 40%）、B（户外 SPA/桑拿露台 25%）、C（庭院光伏离网 20%）、D（户外/泳池房卫浴 15%）交错规划。';
+    ? `Prioritize this topic direction (if it cannot fill all candidates, mix in Categories A to D for variety):\n- Direction: ${activeDirection.direction}\n- Target market: ${activeDirection.targetMarket || 'Global'}`
+    : 'No extra direction specified. Balance across A (40% outdoor decking), B (25% outdoor spa/sauna decks), C (20% backyard solar and off-grid living), and D (15% outdoor/pool-house bath wet zones).';
 
   return template
     .replaceAll('{{CANDIDATE_COUNT}}', String(candidateCount))
     .replaceAll('{{TARGET_COUNT}}', String(targetCount))
     .replaceAll('{{EXTRA_DIRECTION}}', extraDirection)
-    .replaceAll('{{COVERED_BRANDS}}', coveredBrands.length > 0 ? coveredBrands.join(', ') : '暂无')
-    .replaceAll('{{EXISTING_TITLES}}', dedupTitles.join('\n'));
+    .replaceAll('{{COVERED_BRANDS}}', coveredBrands.length > 0 ? coveredBrands.join(', ') : 'None')
+    .replaceAll('{{EXISTING_TITLES}}', promptTitles.join('\n'));
 }
 
-function extractJsonArray(rawText) {
+function cleanField(str) {
+  return String(str || '')
+    .replace(/^\*\*|\*\*$/g, '')
+    .replace(/^`|`$/g, '')
+    .replace(/^["'“”‘’]+|["'“”‘’]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function extractJsonArrayFallback(rawText) {
   let cleaned = String(rawText || '')
     .replace(/^```(?:json)?\s*/i, '')
     .replace(/\s*```$/i, '')
@@ -263,20 +304,135 @@ function extractJsonArray(rawText) {
     if (arrVal) return arrVal;
   }
 
-  throw new Error('未在模型回复中找到合法 JSON 数组');
+  throw new Error('未在模型回复中解析到有效标题行（IDEA: A-D | Bridge | Title | DiffNote）');
 }
 
-function extractJsonObject(rawText) {
-  let cleaned = String(rawText || '')
+function parseCandidateLines(rawText) {
+  const lines = String(rawText || '').split(/\r?\n/);
+  const items = [];
+  const seen = new Set();
+
+  for (const rawLine of lines) {
+    let line = rawLine.trim();
+    if (!line || !line.includes('|')) continue;
+    if (/^\|?[\s:-]+\|[\s|:-]+$/.test(line)) continue;
+
+    line = line
+      .replace(/^[-*•]+\s*/, '')
+      .replace(/^\d+[.)、]\s*/, '')
+      .replace(/^\*\*|\*\*$/g, '')
+      .replace(/^\|+|\|+$/g, '')
+      .trim();
+
+    line = line.replace(/^\*{0,2}IDEA\*{0,2}\s*[:：]\s*/i, '').trim();
+
+    const parts = line.split('|').map((p) => cleanField(p));
+    if (parts.length < 2) continue;
+
+    let catIdx = -1;
+    if (/^(?:Category\s*)?([A-D])$/i.test(parts[0])) {
+      catIdx = 0;
+    } else if (parts.length >= 3 && /^(?:Category\s*)?([A-D])$/i.test(parts[1])) {
+      catIdx = 1;
+    } else {
+      continue;
+    }
+
+    const category = parts[catIdx].match(/([A-D])$/i)[1].toUpperCase();
+    const rest = parts.slice(catIdx + 1);
+    let bridgeTarget = DEFAULT_BRIDGE_BY_CAT[category] || '';
+    let title = '';
+    let diffNote = '';
+
+    if (
+      rest.length >= 3 &&
+      /^(gangsao-core|xcspa|hssolar|chinabathtub)$/i.test(rest[0])
+    ) {
+      bridgeTarget = rest[0].toLowerCase();
+      title = rest[1] || '';
+      diffNote = rest.slice(2).join(' | ').trim();
+    } else if (rest.length >= 3 && rest[0].length <= 20 && !rest[0].includes(':') && rest[1].length >= 30) {
+      bridgeTarget = rest[0];
+      title = rest[1] || '';
+      diffNote = rest.slice(2).join(' | ').trim();
+    } else {
+      title = rest[0] || '';
+      diffNote = rest.slice(1).join(' | ').trim();
+    }
+
+    if (!title) continue;
+    if (/^(example title|english title|<english title>|title)$/i.test(title)) continue;
+    if (title.includes('Example Title Placeholder')) continue;
+
+    const normKey = normalizeText(title);
+    if (!normKey || seen.has(normKey)) continue;
+    seen.add(normKey);
+
+    items.push({ title, category, bridgeTarget, diffNote });
+  }
+
+  if (items.length > 0) return items;
+  return extractJsonArrayFallback(rawText);
+}
+
+function parseReviewLines(rawText) {
+  const resultMap = new Map();
+  const lines = String(rawText || '').split(/\r?\n/);
+
+  for (const rawLine of lines) {
+    let line = rawLine.trim();
+    if (!line || !line.includes('|')) continue;
+    if (/^\|?[\s:-]+\|[\s|:-]+$/.test(line)) continue;
+
+    line = line
+      .replace(/^[-*•]+\s*/, '')
+      .replace(/^\*\*|\*\*$/g, '')
+      .replace(/^\|+|\|+$/g, '')
+      .trim();
+
+    line = line.replace(/^\*{0,2}REVIEW\*{0,2}\s*[:：]\s*/i, '').trim();
+
+    const parts = line.split('|').map((p) => cleanField(p));
+    if (parts.length < 2) continue;
+
+    const idxMatch = parts[0].match(/(\d+)/);
+    if (!idxMatch) continue;
+    const index = Number(idxMatch[1]);
+
+    const decision = parts[1].toUpperCase();
+    if (!/(KEEP|DROP|TRUE|FALSE|保留|剔除)/.test(decision)) continue;
+
+    const keep = /(KEEP|TRUE|保留)/.test(decision) && !/(DROP|FALSE|剔除)/.test(decision);
+    const reason = parts.slice(2).join(' | ').trim();
+    if (/^brief reason here$/i.test(reason)) continue;
+
+    resultMap.set(index, { index, keep, reason });
+  }
+
+  if (resultMap.size > 0) return resultMap;
+
+  const cleaned = String(rawText || '')
     .replace(/^```(?:json)?\s*/i, '')
     .replace(/\s*```$/i, '')
     .trim();
   const firstBrace = cleaned.indexOf('{');
   const lastBrace = cleaned.lastIndexOf('}');
-  if (firstBrace === -1 || lastBrace <= firstBrace) {
-    throw new Error('未在模型回复中找到合法 JSON 对象');
+  if (firstBrace !== -1 && lastBrace > firstBrace) {
+    const parsed = JSON.parse(cleaned.slice(firstBrace, lastBrace + 1));
+    if (Array.isArray(parsed.results)) {
+      for (const r of parsed.results) {
+        if (typeof r.index === 'number') {
+          resultMap.set(r.index, {
+            index: r.index,
+            keep: r.keep !== false,
+            reason: r.reason || '',
+          });
+        }
+      }
+    }
   }
-  return JSON.parse(cleaned.slice(firstBrace, lastBrace + 1));
+
+  return resultMap;
 }
 
 function filterByHardRules(candidates, referenceTitles) {
@@ -375,42 +531,37 @@ function pickWithQuota(candidates, currentSelected, targetCount, quota) {
 async function runSemanticReview(candidates, referenceTitles, requestGeminiWeb) {
   if (!ENABLE_SEMANTIC_REVIEW || candidates.length === 0) return candidates;
 
-  const payload = candidates.map((c, idx) => ({
-    index: idx,
-    candidate: c.title,
-    category: c.category || '',
-    bridgeTarget: c.bridgeTarget || '',
-    similarExisting: findTopSimilarTitles(c.title, referenceTitles, 5),
-  }));
+  const listBlock = candidates
+    .map((c, idx) => {
+      const similar = findTopSimilarTitles(c.title, referenceTitles, 5);
+      const simText = similar.length > 0 ? similar.join(' ; ') : '(none)';
+      return `${idx}. Candidate [${c.category || '?'} -> ${c.bridgeTarget || ''}]: ${c.title}\n   Similar existing: ${simText}`;
+    })
+    .join('\n');
 
   const reviewPrompt = `
-你是 www.gangsao.com（欧美庭院工程、露台翻新与户外生活博客）的资深英文 SEO 主编。请审核以下候选标题：
-1. 是否与各自对应的 similarExisting（现有文章与排队 topic）或本批其他候选存在“搜索意图高度重叠 / 换皮重复”。
-2. C 类（光伏能源）和 D 类（卫浴）标题是否自然挂钩“户外庭院 / 露台 / 泳池房 / 离网木屋”场景：如果硬写纯室内工业光伏器件（如集装箱储能液冷、MC4 压接）或纯室内马桶细节，判 keep: false。
+Review the following candidate blog titles for a backyard decking, patio renovation, and outdoor living blog:
+1. Check whether each candidate duplicates the search intent of its "Similar existing" titles or another candidate in this batch.
+2. Check Category C (solar) and Category D (bath) titles: they must stay tied to outdoor patios, decks, pool houses, or off-grid cabins; mark DROP if a title focuses purely on industrial solar hardware (such as container BESS liquid cooling or MC4 crimping) or purely indoor bathroom plumbing.
 
-判断标准：主题、品牌切角、工程问题明显不同且契合户外庭院定位，判 keep: true；重复或严重跑题判 keep: false。
+Rules:
+- Mark KEEP if the topic, brand angle, or outdoor engineering question is clearly distinct and fits the backyard/patio positioning.
+- Mark DROP if it repeats an existing topic, overlaps heavily with another candidate in this batch (keep only the better one), or drifts off-topic.
 
-待审核清单：
-${JSON.stringify(payload, null, 2)}
+Candidates to review:
+${listBlock}
 
-只输出纯 JSON 对象，不要附加任何解释或表格：
-{
-  "results": [
-    { "index": 0, "keep": true, "reason": "简短中文理由" }
-  ]
-}
+Output ONLY plain text lines (no JSON, no table, no intro or summary). One line per index using this exact format:
+REVIEW: <index> | <KEEP or DROP> | <short reason>
+
+Format example (do not copy):
+REVIEW: 0 | KEEP | Brief reason here
 `.trim();
 
   try {
     console.log(`[语义复核] 正在对 ${candidates.length} 条通过硬筛选的候选做重复度与定位复核...`);
-    const raw = await requestGeminiWeb(reviewPrompt, '"results"', ROOT_DIR);
-    const parsed = extractJsonObject(raw);
-    const resultMap = new Map();
-    if (Array.isArray(parsed.results)) {
-      for (const r of parsed.results) {
-        if (typeof r.index === 'number') resultMap.set(r.index, r);
-      }
-    }
+    const raw = await requestGeminiWeb(reviewPrompt, 'REVIEW:', ROOT_DIR);
+    const resultMap = parseReviewLines(raw);
 
     const kept = [];
     candidates.forEach((c, idx) => {
@@ -515,16 +666,24 @@ async function main() {
   if (coveredBrands.length > 0) console.log(`已自动识别覆盖品牌/经销商: ${coveredBrands.join(', ')}`);
 
   const selected = [];
-  let rollingReferenceTitles = [...initialScan.dedupTitles];
+  const rollingReferenceTitles = [...initialScan.dedupTitles];
+  const priorityTitles = [...initialScan.pendingTitles];
 
   for (let round = 1; round <= MAX_GENERATION_ROUNDS && selected.length < TARGET_ADD_COUNT; round++) {
     const need = TARGET_ADD_COUNT - selected.length;
     const askCount = Math.max(CANDIDATE_COUNT, need * 2);
-    console.log(`\n[生成第 ${round}/${MAX_GENERATION_ROUNDS} 轮] 目标还差 ${need} 条，向 Gemini 请求 ${askCount} 条候选...`);
+    const promptTitles = selectTitlesForPrompt(
+      rollingReferenceTitles,
+      priorityTitles,
+      MAX_PROMPT_EXISTING_TITLES
+    );
+    console.log(
+      `\n[生成第 ${round}/${MAX_GENERATION_ROUNDS} 轮] 目标还差 ${need} 条，向 Gemini 请求 ${askCount} 条候选（附带 ${promptTitles.length}/${rollingReferenceTitles.length} 条去重参考）...`
+    );
 
     const prompt = buildGenerationPrompt({
       template,
-      dedupTitles: rollingReferenceTitles,
+      promptTitles,
       coveredBrands,
       activeDirection,
       candidateCount: askCount,
@@ -533,8 +692,8 @@ async function main() {
 
     let candidates = [];
     try {
-      const raw = await requestGeminiWeb(prompt, '"diffNote"', ROOT_DIR);
-      candidates = extractJsonArray(raw);
+      const raw = await requestGeminiWeb(prompt, 'IDEA:', ROOT_DIR);
+      candidates = parseCandidateLines(raw);
       console.log(`收到候选 ${candidates.length} 条。`);
     } catch (err) {
       console.warn(`[警告] 第 ${round} 轮调用或解析失败: ${err.message}`);
@@ -555,6 +714,7 @@ async function main() {
     for (const item of toTake) {
       selected.push(item);
       rollingReferenceTitles.push(item.title);
+      priorityTitles.push(item.title);
       console.log(`  [入选 ${selected.length}/${TARGET_ADD_COUNT}] [${item.category || '?'} -> ${item.bridgeTarget || ''}] ${item.title}`);
     }
   }

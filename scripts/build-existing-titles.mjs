@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+﻿import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -59,7 +59,7 @@ function main() {
   const failed = [];
 
   if (fs.existsSync(BACKUP_DIR)) {
-    const files = fs.readdirSync(BACKUP_DIR).filter((f) => /\.(md|mdx)$/i.test(f));
+    const files = fs.readdirSync(BACKUP_DIR).filter((f) => /\.(md|mdx)$/i.test(f) && !/^_?index\.(md|mdx)$/i.test(f));
     mdFiles = files.length;
     for (const file of files) {
       const content = fs.readFileSync(path.join(BACKUP_DIR, file), 'utf8');

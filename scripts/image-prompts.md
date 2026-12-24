@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-19 - Zhuart Bamboo Decking Installation: 5 Common Mistakes to Avoid
-
-- **Slug**: `zhuart-bamboo-decking-installation-5-mistakes-to-avoid`
-- **Post URL**: https://www.gangsao.com/feed/38
-- **Image Name**: `zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg`
-- **Local Path**: `client/public/images/posts/zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg`
-- **Cover URL**: https://www.gangsao.com/images/posts/zhuart-bamboo-decking-installation-5-mistakes-to-avoid.jpg
-- **Image Source**: `placeholder.jpg`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Wide-angle 16:9 architectural cover photograph of a contemporary waterfront residential terrace paved with rich Deep Charcoal thermally modified strand-woven bamboo decking, clean screw-free hidden-clip plank lines receding toward a minimalist concrete and glass pavilion at golden hour, showing uniform 5 mm edge drainage gaps and tight tongue-and-groove butt joints, with a neatly arranged bamboo sample kit and brushed stainless steel L-fastener and U-fastener clips beside a discrete matte stone plaque etched with ZHUART in the lower foreground corner, natural directional sunlight highlighting dense bamboo grain texture, shot on a 24mm architectural tilt-shift lens, f/8, razor-sharp detail, authentic editorial photography.
-
----
-
 ## 2026-12-20 - REBO Bamboo Lifespan in Extreme Weather: How DeckGuardian Rates It
 
 - **Slug**: `rebo-bamboo-lifespan-extreme-weather-deckguardian-rating`
@@ -57,6 +43,7 @@
   > Wide-angle 16:9 widescreen architectural cover photograph of a modern commercial courtyard deck clad in rich dark espresso dassoXTR fused bamboo decking planks with crisp parallel linear grain and tight hidden-clip shadow gaps, soft overcast daylight after light rain showing natural water beading along lightly textured board edges, architectural concrete planter walls and a matte black steel pergola overhead, a neatly cut sample board resting on a stone bench showing ultra-dense strand-woven core fibers with subtle debossed dassoXTR edge branding, captured on a 24mm tilt-shift lens, realistic textures, muted natural palette, clean editorial composition, no overlaid graphics
 
 ---
+
 ## 2026-12-23 - Carbon Negative Backyards: How EcoGreenHaus Uses REBO Bamboo
 
 - **Slug**: `carbon-negative-backyards-ecogreenhaus-rebo-bamboo`
