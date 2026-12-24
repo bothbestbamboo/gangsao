@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T12:31:42.311Z",
+  "updatedAt": "2026-12-24T02:37:35.835Z",
   "stats": {
-    "totalRecords": 27,
-    "uniqueTitlesForDedup": 44,
-    "unpublishedInQueue": 9,
+    "totalRecords": 32,
+    "uniqueTitlesForDedup": 52,
+    "unpublishedInQueue": 11,
     "lowWatermark": 15,
     "needReplenish": true
   },
@@ -48,6 +48,24 @@
       "filename": "califloors-vs-trex-solid-bamboo-decking-comparison.md",
       "finalTitle": "CaliFloors vs. Trex: Why Homeowners Are Choosing Solid Bamboo Over Composite Decking",
       "topic": "CaliFloors vs. Trex: Why More Homeowners Are Switching to Solid Bamboo Decking",
+      "published": true
+    },
+    {
+      "filename": "carbon-negative-backyards-ecogreenhaus-rebo-bamboo.md",
+      "finalTitle": "Carbon Negative Backyards: How EcoGreenHaus Uses REBO Bamboo",
+      "topic": "Carbon Negative Backyards: How EcoGreenHaus Utilizes REBO Bamboo for Green Building",
+      "published": true
+    },
+    {
+      "filename": "dassoxtr-fused-bamboo-decking-fading-warping-rot.md",
+      "finalTitle": "dassoXTR Fused Bamboo Decking: Solving Fading, Warping, and Rot",
+      "topic": "Fading, Warping, and Rot: How dassoXTR Solves the Biggest Decking Nightmares",
+      "published": true
+    },
+    {
+      "filename": "decksgo-installation-secrets-ambooo-bamboo-deck-care.md",
+      "finalTitle": "DecksGo Installation Secrets: Ambooo Bamboo Deck Care Year-Round",
+      "topic": "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
       "published": true
     },
     {
@@ -118,24 +136,6 @@
     },
     {
       "filename": "",
-      "finalTitle": "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
-      "topic": "",
-      "published": false
-    },
-    {
-      "filename": "",
-      "finalTitle": "Fading, Warping, and Rot: How dassoXTR Solves the Biggest Decking Nightmares",
-      "topic": "",
-      "published": false
-    },
-    {
-      "filename": "",
-      "finalTitle": "Carbon Negative Backyards: How EcoGreenHaus Utilizes REBO Bamboo for Green Building",
-      "topic": "",
-      "published": false
-    },
-    {
-      "filename": "",
       "finalTitle": "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
       "topic": "",
       "published": false
@@ -169,6 +169,36 @@
       "finalTitle": "Pool House Wet Room Waterproofing: Drain Slopes and Glass Screens",
       "topic": "",
       "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Aluminum vs. Timber Deck Joists: Span, Rot Resistance, and Total Cost",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Recessed Hot Tub Deck Framing: Vault Access, Drainage, and Clearance",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Solar Pergola Patio Canopies: Sizing, Power Output, and ROI Timeline",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Outdoor Shower Hardware: 316 vs. 304 Stainless Steel in Coastal Air",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Decking Slip Ratings Explained: P-Ratings, R-Values, and Wet Grip Tests",
+      "topic": "",
+      "published": false
     }
   ],
   "dedupTitles": [
@@ -186,6 +216,12 @@
     "A Contractor's Take: DeckGuardian Shares the Top 5 Reasons to Choose Bamboo Decking",
     "CaliFloors vs. Trex: Why Homeowners Are Choosing Solid Bamboo Over Composite Decking",
     "CaliFloors vs. Trex: Why More Homeowners Are Switching to Solid Bamboo Decking",
+    "Carbon Negative Backyards: How EcoGreenHaus Uses REBO Bamboo",
+    "Carbon Negative Backyards: How EcoGreenHaus Utilizes REBO Bamboo for Green Building",
+    "dassoXTR Fused Bamboo Decking: Solving Fading, Warping, and Rot",
+    "Fading, Warping, and Rot: How dassoXTR Solves the Biggest Decking Nightmares",
+    "DecksGo Installation Secrets: Ambooo Bamboo Deck Care Year-Round",
+    "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
     "Bamboo Decking Buying Guide: Dunn Lumber Standards, Specs, and Climate Trade-Offs",
     "The Dunn Lumber Guide: Everything You Must Know Before Buying Bamboo Decking",
     "Eva-Last Composite vs. Anos Bamboo: Which Decking Delivers Better Long-Term ROI?",
@@ -207,14 +243,16 @@
     "Zhuart Bamboo Exposed: How to Get Affordable Luxury for Your Next Deck Renovation",
     "Zhuart Bamboo Decking Installation: 5 Common Mistakes to Avoid",
     "Avoid These 5 Common Mistakes When Installing Zhuart Bamboo Decking",
-    "DecksGo Installation Secrets: How to Keep Your Ambooo Bamboo Deck Looking New Year-Round",
-    "Fading, Warping, and Rot: How dassoXTR Solves the Biggest Decking Nightmares",
-    "Carbon Negative Backyards: How EcoGreenHaus Utilizes REBO Bamboo for Green Building",
     "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
     "Helical Piles vs. Concrete Piers for Backyard Deck Foundations",
     "Swim Spa Deck Load Calculations: PSF Ratings and Support Specs",
     "Solar Deck Lighting vs. Low-Voltage Wiring: Output and Lifespan",
     "Deck Board Gap Spacing Rules for Freeze-Thaw and Humid Climates",
-    "Pool House Wet Room Waterproofing: Drain Slopes and Glass Screens"
+    "Pool House Wet Room Waterproofing: Drain Slopes and Glass Screens",
+    "Aluminum vs. Timber Deck Joists: Span, Rot Resistance, and Total Cost",
+    "Recessed Hot Tub Deck Framing: Vault Access, Drainage, and Clearance",
+    "Solar Pergola Patio Canopies: Sizing, Power Output, and ROI Timeline",
+    "Outdoor Shower Hardware: 316 vs. 304 Stainless Steel in Coastal Air",
+    "Decking Slip Ratings Explained: P-Ratings, R-Values, and Wet Grip Tests"
   ]
 }
