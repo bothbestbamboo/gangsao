@@ -250,7 +250,15 @@
   },
   {
     "topic": "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
-    "published": false
+    "title": "Bamboo Decking Over Exotic Hardwoods: Why Golden State Lumber Recommends Sustainable Toughness",
+    "slug": "https://www.gangsao.com/feed/43",
+    "filename": "bamboo-decking-over-exotic-hardwoods-golden-state-lumber.md",
+    "image": "bamboo-decking-over-exotic-hardwoods-golden-state-lumber.jpg",
+    "coverUrl": "https://www.gangsao.com/images/posts/bamboo-decking-over-exotic-hardwoods-golden-state-lumber.jpg",
+    "imageSource": "placeholder.jpg",
+    "published": true,
+    "model": "gemini-web-account",
+    "publishedAt": "2026-12-24T22:47:57.078Z"
   },
   {
     "topic": "Helical Piles vs. Concrete Piers for Backyard Deck Foundations",
