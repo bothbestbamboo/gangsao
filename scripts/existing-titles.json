@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-24T02:37:35.835Z",
+  "updatedAt": "2026-12-25T05:08:55.557Z",
   "stats": {
-    "totalRecords": 32,
-    "uniqueTitlesForDedup": 52,
-    "unpublishedInQueue": 11,
+    "totalRecords": 37,
+    "uniqueTitlesForDedup": 58,
+    "unpublishedInQueue": 15,
     "lowWatermark": 15,
-    "needReplenish": true
+    "needReplenish": false
   },
   "entries": [
     {
@@ -24,6 +24,12 @@
       "filename": "bamboo-decking-hidden-costs-dunn-lumber-before-you-buy.md",
       "finalTitle": "Bamboo Decking Hidden Costs: What Dunn Lumber Wants You to Know Before You Buy",
       "topic": "The Hidden Costs of Bamboo Decking: What Dunn Lumber Wants You to Know Before You Buy",
+      "published": true
+    },
+    {
+      "filename": "bamboo-decking-over-exotic-hardwoods-golden-state-lumber.md",
+      "finalTitle": "Bamboo Decking Over Exotic Hardwoods: Why Golden State Lumber Recommends Sustainable Toughness",
+      "topic": "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
       "published": true
     },
     {
@@ -136,12 +142,6 @@
     },
     {
       "filename": "",
-      "finalTitle": "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
-      "topic": "",
-      "published": false
-    },
-    {
-      "filename": "",
       "finalTitle": "Helical Piles vs. Concrete Piers for Backyard Deck Foundations",
       "topic": "",
       "published": false
@@ -199,6 +199,36 @@
       "finalTitle": "Decking Slip Ratings Explained: P-Ratings, R-Values, and Wet Grip Tests",
       "topic": "",
       "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Hidden Deck Fasteners vs. Face Screws: Uplift, Clips, and Board Swaps",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Hot Tub Cover Lifter Clearance: Deck Walls, Railings, and Access Gaps",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Powering a Hot Tub with Home Solar and Battery Storage: kWh Sizing FAQ",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Low-Clearance Bamboo Deck Cupping: Airflow Gaps and Moisture Fixes",
+      "topic": "",
+      "published": false
+    },
+    {
+      "filename": "",
+      "finalTitle": "Pool-House Vanities: Marine Plywood vs. PVC in High-Humidity Zones",
+      "topic": "",
+      "published": false
     }
   ],
   "dedupTitles": [
@@ -208,6 +238,8 @@
     "Golden State Lumber Highlights: The Best Bamboo Decking Options for Fire-Prone Regions",
     "Bamboo Decking Hidden Costs: What Dunn Lumber Wants You to Know Before You Buy",
     "The Hidden Costs of Bamboo Decking: What Dunn Lumber Wants You to Know Before You Buy",
+    "Bamboo Decking Over Exotic Hardwoods: Why Golden State Lumber Recommends Sustainable Toughness",
+    "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
     "Bamboo Decking Pros and Cons: Timber Town Debates on Upgrading Outdoor Decks",
     "Timber Town Debates: The Real Pros and Cons of Upgrading to Bamboo Decking",
     "Bamboo Decking in Intense Southern Heat: Expert Advice from Lee Roy Jordan Lumber",
@@ -243,7 +275,6 @@
     "Zhuart Bamboo Exposed: How to Get Affordable Luxury for Your Next Deck Renovation",
     "Zhuart Bamboo Decking Installation: 5 Common Mistakes to Avoid",
     "Avoid These 5 Common Mistakes When Installing Zhuart Bamboo Decking",
-    "Sustainable but Tough: Why Golden State Lumber Recommends Bamboo Over Exotic Hardwoods",
     "Helical Piles vs. Concrete Piers for Backyard Deck Foundations",
     "Swim Spa Deck Load Calculations: PSF Ratings and Support Specs",
     "Solar Deck Lighting vs. Low-Voltage Wiring: Output and Lifespan",
@@ -253,6 +284,11 @@
     "Recessed Hot Tub Deck Framing: Vault Access, Drainage, and Clearance",
     "Solar Pergola Patio Canopies: Sizing, Power Output, and ROI Timeline",
     "Outdoor Shower Hardware: 316 vs. 304 Stainless Steel in Coastal Air",
-    "Decking Slip Ratings Explained: P-Ratings, R-Values, and Wet Grip Tests"
+    "Decking Slip Ratings Explained: P-Ratings, R-Values, and Wet Grip Tests",
+    "Hidden Deck Fasteners vs. Face Screws: Uplift, Clips, and Board Swaps",
+    "Hot Tub Cover Lifter Clearance: Deck Walls, Railings, and Access Gaps",
+    "Powering a Hot Tub with Home Solar and Battery Storage: kWh Sizing FAQ",
+    "Low-Clearance Bamboo Deck Cupping: Airflow Gaps and Moisture Fixes",
+    "Pool-House Vanities: Marine Plywood vs. PVC in High-Humidity Zones"
   ]
 }
