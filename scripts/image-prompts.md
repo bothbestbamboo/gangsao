@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-21 - DecksGo Installation Secrets: Ambooo Bamboo Deck Care Year-Round
-
-- **Slug**: `decksgo-installation-secrets-ambooo-bamboo-deck-care`
-- **Post URL**: https://www.gangsao.com/feed/40
-- **Image Name**: `decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg`
-- **Local Path**: `client/public/images/posts/decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg`
-- **Cover URL**: https://www.gangsao.com/images/posts/decksgo-installation-secrets-ambooo-bamboo-deck-care.jpg
-- **Image Source**: `placeholder.jpg`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Architectural 16:9 widescreen editorial photograph of a freshly built modern backyard terrace clad in rich caramel-brown Ambooo strand-woven bamboo decking, crisp uniform 5 mm shadow-line gaps with flush concealed stainless steel clip alignment, clean perimeter crushed-gravel drainage channel bordering a green lawn, warm cedar and off-white stucco home facade in the background, soft late-afternoon golden-hour lighting emphasizing dense bamboo grain and matte penetrating oil sheen, shot with a 24mm tilt-shift lens for sharp straight board perspective, a neat bamboo decking sample board resting on a corner stone bench displaying subtle laser-etched gangsao.com branding, photorealistic natural color palette, no floating graphic overlays or watermarks.
-
----
-
 ## 2026-12-22 - dassoXTR Fused Bamboo Decking: Solving Fading, Warping, and Rot
 
 - **Slug**: `dassoxtr-fused-bamboo-decking-fading-warping-rot`
@@ -43,6 +29,7 @@
   > Architectural 16:9 widescreen dusk photograph of a modern carbon negative backyard built around a minimalist timber-and-glass EcoGreenHaus residence, expansive warm dark-brown REBO strand-woven bamboo decking terrace with clean concealed fastener lines, matching vertical bamboo exterior wall cladding and pergola louvers, lush native drought-tolerant garden borders and permeable gravel drainage paths, natural golden-hour side lighting highlighting dense bamboo grain textures, foreground stone bench displaying two neat bamboo decking sample boards with subtle matte laser engravings reading "REBO Bamboo" and "gangsao.com", shot on a full-frame 24mm tilt-shift lens, realistic depth of field, balanced natural color grading, sharp architectural focus, no artificial CGI gloss.
 
 ---
+
 ## 2026-12-24 - Bamboo Decking Over Exotic Hardwoods: Why Golden State Lumber Recommends Sustainable Toughness
 
 - **Slug**: `bamboo-decking-over-exotic-hardwoods-golden-state-lumber`
