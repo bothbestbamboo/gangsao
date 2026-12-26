@@ -1,9 +1,9 @@
 name: Auto Publish Blog Post
 
 on:
-  schedule:
-    # 北京时间 08:10 = UTC 00:10（错峰触发，避开整点拥堵）
-    - cron: '10 0 * * *'
+  # [已迁移至 Antigravity Cloud Automations，停用旧定时触发，保留手动按钮]
+  #   # 北京时间 08:10 = UTC 00:10（错峰触发，避开整点拥堵）
+  #   - cron: '10 0 * * *'
   # 允许你在 GitHub 页面随时点击 "Run workflow" 手动测试
   workflow_dispatch:
 
