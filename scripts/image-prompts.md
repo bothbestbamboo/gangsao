@@ -42,3 +42,16 @@
   > Wide-angle 16:9 architectural editorial photograph of a residential backyard deck framing installation in crisp morning daylight, showing heavy galvanized steel helical screw piles with bolted U-channel brackets driven cleanly into manicured green lawn with zero mud or excavation spoil, supporting straight pressure-treated rim beams and joists on a neat grid, with a stack of rich dark caramelized strand-woven bamboo decking planks staged nearby on timber stickers beside a cedar-and-glass modern home, shot on a 24mm tilt-shift lens, realistic construction textures, natural balanced color grading, crisp depth of field, clean architectural composition, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2026-12-27 - Swim Spa Deck Load Calculations: PSF Ratings and Support Specs
+
+- **Slug**: `swim-spa-deck-load-calculations-psf-ratings-support-specs`
+- **Post URL**: https://www.gangsao.com/feed/45
+- **Image Name**: `swim-spa-deck-load-calculations-psf-ratings-support-specs.jpg`
+- **Local Path**: `client/public/images/posts/swim-spa-deck-load-calculations-psf-ratings-support-specs.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/swim-spa-deck-load-calculations-psf-ratings-support-specs.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a luxury modern backyard featuring a rectangular acrylic swim spa set flush inside a dark caramelized thermally modified strand-woven bamboo deck surround, crisp morning sunlight catching subtle water ripples and dense linear bamboo grain with concealed fastener lines, flush removable bamboo service hatch panels visible beside the equipment bay, subtle glass perimeter windbreak and minimalist cedar-and-stone residence in the background, shot on a full-frame 24mm tilt-shift lens, realistic depth of field, natural balanced color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
