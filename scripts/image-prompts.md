@@ -29,3 +29,16 @@
   > Architectural wide-angle 16:9 photograph of a luxury Northern California hillside residence featuring a freshly installed dark caramelized thermally modified bamboo deck overlooking redwood trees at golden hour, with a clean stacked bamboo decking sample board subtly displaying Golden State Lumber text resting on an outdoor stone bench in the foreground, natural sunlight highlighting fine wood grain, ultra-sharp editorial building materials photography, 8k resolution
 
 ---
+## 2026-12-27 - Helical Piles vs. Concrete Piers for Backyard Deck Foundations
+
+- **Slug**: `helical-piles-vs-concrete-piers-backyard-deck-foundations`
+- **Post URL**: https://www.gangsao.com/feed/44
+- **Image Name**: `helical-piles-vs-concrete-piers-backyard-deck-foundations.jpg`
+- **Local Path**: `client/public/images/posts/helical-piles-vs-concrete-piers-backyard-deck-foundations.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/helical-piles-vs-concrete-piers-backyard-deck-foundations.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a residential backyard deck framing installation in crisp morning daylight, showing heavy galvanized steel helical screw piles with bolted U-channel brackets driven cleanly into manicured green lawn with zero mud or excavation spoil, supporting straight pressure-treated rim beams and joists on a neat grid, with a stack of rich dark caramelized strand-woven bamboo decking planks staged nearby on timber stickers beside a cedar-and-glass modern home, shot on a 24mm tilt-shift lens, realistic construction textures, natural balanced color grading, crisp depth of field, clean architectural composition, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
