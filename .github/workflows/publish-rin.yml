@@ -1,0 +1,51 @@
+name: Publish Queued Rin Drafts
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'pending-rin-drafts/*.json'
+  workflow_dispatch:
+
+concurrency:
+  group: publish-rin-gangsao
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish-rin-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish queued drafts to Rin
+        env:
+          RIN_API_URL: ${{ secrets.RIN_API_URL }}
+          RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+          RIN_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+          RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
+        run: node scripts/publish-rin-queue.mjs
+
+      - name: Commit published artifacts and remove processed queue files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A pending-rin-drafts/ generated-posts/ client/public/images/posts/ client/public/sitemap-all.xml scripts/image-prompts.md scripts/titles.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(blog): publish queued Rin drafts [skip ci]"
+            git pull --rebase --autostash origin main || git pull --rebase --autostash
+            git push origin main
+          else
+            echo "No changes to commit."
+          fi
