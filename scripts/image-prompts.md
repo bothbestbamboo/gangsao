@@ -43,3 +43,16 @@
   > Wide-angle 16:9 architectural editorial photograph of a luxury modern backyard featuring a rectangular acrylic swim spa set flush inside a dark caramelized thermally modified strand-woven bamboo deck surround, crisp morning sunlight catching subtle water ripples and dense linear bamboo grain with concealed fastener lines, flush removable bamboo service hatch panels visible beside the equipment bay, subtle glass perimeter windbreak and minimalist cedar-and-stone residence in the background, shot on a full-frame 24mm tilt-shift lens, realistic depth of field, natural balanced color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2026-12-28 - Solar Deck Lighting vs. Low-Voltage Wiring: Output and Lifespan
+
+- **Slug**: `solar-deck-lighting-vs-low-voltage-wiring-output-lifespan`
+- **Post URL**: https://www.gangsao.com/feed/46
+- **Image Name**: `solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg`
+- **Local Path**: `client/public/images/posts/solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph at blue hour twilight of a modern residential backyard deck crafted from dark caramelized thermally modified strand-woven bamboo decking planks with crisp linear grain and concealed fastener lines, showcasing warm 2700K low-voltage LED stair riser lights and subtle under-rail strip lighting casting clean pools of light across wide steps alongside a minimal matte-black post cap fixture with a tiny flush monocrystalline solar glass top for visual contrast, understated landscape framing with a cedar-and-glass residence in the soft background, realistic evening exposure balancing warm tungsten-like LED glow against deep twilight sky, shot on a full-frame 24mm tilt-shift lens, sharp architectural textures, balanced natural color grading, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
