@@ -43,3 +43,16 @@
   > Wide-angle 16:9 architectural editorial photograph at blue hour twilight of a modern residential backyard deck crafted from dark caramelized thermally modified strand-woven bamboo decking planks with crisp linear grain and concealed fastener lines, showcasing warm 2700K low-voltage LED stair riser lights and subtle under-rail strip lighting casting clean pools of light across wide steps alongside a minimal matte-black post cap fixture with a tiny flush monocrystalline solar glass top for visual contrast, understated landscape framing with a cedar-and-glass residence in the soft background, realistic evening exposure balancing warm tungsten-like LED glow against deep twilight sky, shot on a full-frame 24mm tilt-shift lens, sharp architectural textures, balanced natural color grading, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2026-12-29 - Deck Board Gap Spacing Rules for Freeze-Thaw and Humid Climates
+
+- **Slug**: `deck-board-gap-spacing-rules-freeze-thaw-humid-climates`
+- **Post URL**: https://www.gangsao.com/feed/47
+- **Image Name**: `deck-board-gap-spacing-rules-freeze-thaw-humid-climates.jpg`
+- **Local Path**: `client/public/images/posts/deck-board-gap-spacing-rules-freeze-thaw-humid-climates.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/deck-board-gap-spacing-rules-freeze-thaw-humid-climates.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a newly installed modern backyard deck made from dark caramelized thermally modified strand-woven bamboo decking planks with crisp linear grain and razor-even 5 to 6 mm side-to-side expansion gaps running diagonally toward a minimalist cedar-and-glass residence in cool overcast morning daylight after light rain, subtle fresh water beads resting along plank edges and cleanly draining through open shadows revealing matte black joist flashing tape and discreet 316 stainless hidden fastener clips recessed inside side grooves, foreground low-angle depth capturing the uniform 12 mm perimeter clearance along a light limestone threshold, shot on a full-frame 24mm tilt-shift lens, realistic moisture and natural wood fiber textures, balanced neutral color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
