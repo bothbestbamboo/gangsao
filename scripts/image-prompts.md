@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-24 - Bamboo Decking Over Exotic Hardwoods: Why Golden State Lumber Recommends Sustainable Toughness
-
-- **Slug**: `bamboo-decking-over-exotic-hardwoods-golden-state-lumber`
-- **Post URL**: https://www.gangsao.com/feed/43
-- **Image Name**: `bamboo-decking-over-exotic-hardwoods-golden-state-lumber.jpg`
-- **Local Path**: `client/public/images/posts/bamboo-decking-over-exotic-hardwoods-golden-state-lumber.jpg`
-- **Cover URL**: https://www.gangsao.com/images/posts/bamboo-decking-over-exotic-hardwoods-golden-state-lumber.jpg
-- **Image Source**: `placeholder.jpg`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Architectural wide-angle 16:9 photograph of a luxury Northern California hillside residence featuring a freshly installed dark caramelized thermally modified bamboo deck overlooking redwood trees at golden hour, with a clean stacked bamboo decking sample board subtly displaying Golden State Lumber text resting on an outdoor stone bench in the foreground, natural sunlight highlighting fine wood grain, ultra-sharp editorial building materials photography, 8k resolution
-
----
-
 ## 2026-12-27 - Helical Piles vs. Concrete Piers for Backyard Deck Foundations
 
 - **Slug**: `helical-piles-vs-concrete-piers-backyard-deck-foundations`
@@ -43,6 +29,7 @@
   > Wide-angle 16:9 architectural editorial photograph of a luxury modern backyard featuring a rectangular acrylic swim spa set flush inside a dark caramelized thermally modified strand-woven bamboo deck surround, crisp morning sunlight catching subtle water ripples and dense linear bamboo grain with concealed fastener lines, flush removable bamboo service hatch panels visible beside the equipment bay, subtle glass perimeter windbreak and minimalist cedar-and-stone residence in the background, shot on a full-frame 24mm tilt-shift lens, realistic depth of field, natural balanced color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+
 ## 2026-12-28 - Solar Deck Lighting vs. Low-Voltage Wiring: Output and Lifespan
 
 - **Slug**: `solar-deck-lighting-vs-low-voltage-wiring-output-lifespan`
