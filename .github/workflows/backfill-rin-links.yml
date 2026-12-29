@@ -38,12 +38,21 @@ jobs:
       - name: Run Rin link backfill script
         env:
           RIN_API_URL: ${{ secrets.RIN_API_URL }}
-          RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
-          RIN_ADMIN_PASSWORD: ${{ secrets.RIN_PASSWORD }}
+          RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME || secrets.RIN_ADMIN_USERNAME }}
+          RIN_ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD || secrets.RIN_ADMIN_PASSWORD }}
           RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
+          RIN_TOKEN: ${{ secrets.RIN_TOKEN }}
+          RIN_COOKIE: ${{ secrets.RIN_COOKIE }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           ONLY_IDS: ${{ github.event.inputs.only_ids }}
-        run: node scripts/backfill-rin-links.mjs
+        run: |
+          echo "RIN_API_URL: $([ -n "$RIN_API_URL" ] && echo SET || echo EMPTY)"
+          echo "RIN_ADMIN_USERNAME: $([ -n "$RIN_ADMIN_USERNAME" ] && echo SET || echo EMPTY)"
+          echo "RIN_ADMIN_PASSWORD: $([ -n "$RIN_ADMIN_PASSWORD" ] && echo SET || echo EMPTY)"
+          echo "RIN_LOGIN_PATH: $([ -n "$RIN_LOGIN_PATH" ] && echo SET || echo EMPTY)"
+          echo "RIN_TOKEN: $([ -n "$RIN_TOKEN" ] && echo SET || echo EMPTY)"
+          echo "RIN_COOKIE: $([ -n "$RIN_COOKIE" ] && echo SET || echo EMPTY)"
+          node scripts/backfill-rin-links.mjs
 
       - name: Upload backup and preview report
         if: always()
