@@ -21,7 +21,7 @@ Regional building-material distributors sit directly between global forestry sup
 
 ### Rapid Harvest Cycles Without Clear-Cutting
 
-Exotic decking hardwoods like Ipe (*Handroanthus* species) and Cumaru (*Dipteryx odorata*) require 60 to 100 years to reach harvestable trunk diameters in old-growth tropical canopies. Even under selective logging permits, extracting individual trees damages surrounding forest strata and leaves slow-recovering gaps. Moso bamboo (*Phyllostachys edulis*), by contrast, is a woody giant grass whose culms reach structural maturity in four to five years. Harvesting mature culms selectively every year leaves the underground rhizome network intact, allowing new shoots to regenerate rapidly without replanting, soil erosion, or heavy forestry machinery.
+Exotic decking hardwoods like Ipe (*Handroanthus* species) and Cumaru (*Dipteryx odorata*) require 60 to 100 years to reach harvestable trunk diameters in old-growth tropical canopies. Even under selective logging permits, extracting individual trees damages surrounding forest strata and leaves slow-recovering gaps. [Moso bamboo](/feed/26) (*Phyllostachys edulis*), by contrast, is a woody giant grass whose culms reach structural maturity in four to five years. Harvesting mature culms selectively every year leaves the underground rhizome network intact, allowing new shoots to regenerate rapidly without replanting, soil erosion, or heavy forestry machinery.
 
 ### Supply Chain Volatility and CITES Controls
 
@@ -31,7 +31,7 @@ In November 2024, stricter CITES Appendix II international trade rules took effe
 
 **Key Takeaway:** Thermally modified strand-woven bamboo matches or exceeds Brazilian Ipe in Janka surface hardness and density while eliminating the internal sugars that attract rot fungi and wood-boring insects.
 
-Homeowners who picture hollow garden fencing or soft interior laminate often assume outdoor bamboo cannot survive heavy patio furniture, dogs, or wet coastal winters. Exterior architectural bamboo is an entirely different engineered composite. Manufacturers strip mature Moso bamboo culms into fine fiber bundles, subject them to controlled thermal modification at 190 to 200 degrees Celsius, saturate the strands with exterior-grade phenolic resin, and compress them under extreme hydraulic heat and pressure. The finished billet reaches a density of 1,150 to 1,200 kilograms per cubic meter, sinking immediately in water just like dense tropical ironwoods.
+Homeowners who picture hollow garden fencing or soft interior laminate often assume outdoor bamboo cannot survive heavy patio furniture, dogs, or wet coastal winters. Exterior architectural bamboo is an entirely different engineered composite. Manufacturers strip mature Moso bamboo culms into fine fiber bundles, subject them to controlled [thermal modification](/feed/22) at 190 to 200 degrees Celsius, saturate the strands with exterior-grade phenolic resin, and compress them under extreme hydraulic heat and pressure. The finished billet reaches a density of 1,150 to 1,200 kilograms per cubic meter, sinking immediately in water just like dense tropical ironwoods.
 
 | Performance Metric | Thermally Modified Bamboo | Brazilian Ipe | Cumaru (Brazilian Teak) | Western Red Cedar |
 | :--- | :--- | :--- | :--- | :--- |
@@ -59,7 +59,7 @@ Across hillside neighborhoods in Marin, Santa Rosa, Oakland, and the Santa Cruz 
 
 ### Inherent Class A Fire Performance
 
-Because thermally modified bamboo is compressed so tightly, oxygen cannot easily penetrate the board core to sustain combustion. Products stocked by Golden State Lumber—including MOSO Bamboo X-treme and DassoXTR—carry verified ASTM E84 Class A flame spread ratings and California WUI listings straight out of the factory. Unlike capped plastic-wood composites that can soften, melt, or drip burning polymer under intense radiant heat, dense carbonized bamboo chars slowly on the outer skin, protecting the structural mass beneath.
+Because [thermally modified bamboo](https://www.bambooindustry.com/product/decking/) is compressed so tightly, oxygen cannot easily penetrate the board core to sustain combustion. Products stocked by Golden State Lumber—including MOSO Bamboo X-treme and DassoXTR—carry verified ASTM E84 Class A flame spread ratings and California WUI listings straight out of the factory. Unlike capped plastic-wood composites that can soften, melt, or drip burning polymer under intense radiant heat, dense carbonized bamboo chars slowly on the outer skin, protecting the structural mass beneath.
 
 ### Handling Coastal Fog and Inland Heat
 
