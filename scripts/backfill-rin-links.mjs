@@ -42,7 +42,7 @@ const MOTHERSHIP_WHITELIST = {
   },
   41: {
     url: 'https://www.bambooindustry.com/product/deck-dark-small-ripple/',
-    keywords: ['fused bamboo decking', 'thermo-modified bamboo', 'thermal modification', 'bamboo decking'],
+    keywords: ['fused bamboo decking', 'thermo-modified bamboo', 'outdoor bamboo decking', 'bamboo decking'],
   },
   36: {
     url: 'https://www.bambooindustry.com/product/deck-brown-small-ripple/',
@@ -54,7 +54,7 @@ const MOTHERSHIP_WHITELIST = {
   },
   31: {
     url: 'https://www.bambooindustry.com/product/deck-brown-small-groove/',
-    keywords: ['exterior strand-woven bamboo decking', 'strand-woven bamboo decking', 'thermo-treated bamboo', 'bamboo decking'],
+    keywords: ['exterior strand-woven bamboo decking', 'strand-woven bamboo decking', 'thermo-treated bamboo', 'strand-woven bamboo', 'bamboo decking'],
   },
   22: {
     url: 'https://www.bambooindustry.com/product/deck-dark-flat-side/',
@@ -66,7 +66,7 @@ const MOTHERSHIP_WHITELIST = {
   },
   12: {
     url: 'https://www.bambooindustry.com/product/fossilized-caramel-130mm/',
-    keywords: ['strand-woven bamboo flooring', 'strand woven bamboo flooring', 'commercial bamboo flooring', 'bamboo flooring'],
+    keywords: ['strand-woven bamboo flooring', 'strand woven bamboo flooring', 'commercial bamboo flooring', 'bamboo flooring', 'solid strand-woven boards'],
   },
   6: {
     url: 'https://www.bambooindustry.com/product/bamboo-standing-desk-desktop/',
@@ -175,6 +175,10 @@ function loadInternalRules() {
     for (const kw of item.keywords || []) {
       const cleanKw = String(kw || '').trim();
       if (!cleanKw) continue;
+      // 双重兜底：防止 link-map.json 仍留有裸词 "MOSO" / "MOSO Bamboo" 误伤原料毛竹描述
+      if (normUrl === '/feed/26' && /^moso(\s+bamboo)?$/i.test(cleanKw)) {
+        continue;
+      }
       rules.push({
         url: item.url.trim(),
         normUrl,
@@ -197,6 +201,7 @@ function getEligibleLineIndices(lines) {
   const eligible = [];
   let inCodeFence = false;
   let skippedFirst = !SKIP_FIRST_PARAGRAPH;
+  let inAboutBoilerplate = false;
 
   for (let i = 0; i < lines.length; i++) {
     const trimmed = lines[i].trim();
@@ -206,9 +211,29 @@ function getEligibleLineIndices(lines) {
     }
     if (inCodeFence) continue;
 
+    // 跳过文末固定的 About Bothbest / 品牌落款段
+    if (/^(#{1,6}\s*)?(about bothbest|bothbest manufacturer profile)\b/i.test(trimmed)) {
+      inAboutBoilerplate = true;
+      continue;
+    }
+    if (inAboutBoilerplate) {
+      if (/^#{1,6}\s/.test(trimmed)) inAboutBoilerplate = false;
+      else continue;
+    }
+    if (/^bothbest is a (leading|professional|premier|dedicated)\b/i.test(trimmed)) {
+      continue;
+    }
+
+    const isListItem = /^([-*+]|\d+\.)\s+/.test(trimmed);
+    const isPlainHeading =
+      !isListItem &&
+      trimmed.length <= 100 &&
+      !/[.!?。！？;:"”')\]：]$/.test(trimmed);
+
     if (
       !trimmed ||
       /^#{1,6}\s/.test(trimmed) ||
+      isPlainHeading ||
       trimmed.startsWith('|') ||
       trimmed.startsWith('![') ||
       trimmed.startsWith('>') ||
