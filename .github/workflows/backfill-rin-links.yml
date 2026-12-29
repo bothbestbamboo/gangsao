@@ -1,0 +1,68 @@
+name: Backfill Rin Internal Links
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '预览模式（true=只导出备份和报告，不改线上；false=正式回写线上）'
+        type: boolean
+        required: true
+        default: true
+      only_ids:
+        description: '可选：仅处理指定文章ID（逗号分隔，如 43 做单篇测试；留空处理全站）'
+        type: string
+        required: false
+        default: ''
+
+concurrency:
+  group: backfill-rin-gangsao
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  backfill-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Rin link backfill script
+        env:
+          RIN_API_URL: ${{ secrets.RIN_API_URL }}
+          RIN_ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+          RIN_ADMIN_PASSWORD: ${{ secrets.RIN_PASSWORD }}
+          RIN_LOGIN_PATH: ${{ secrets.RIN_LOGIN_PATH }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          ONLY_IDS: ${{ github.event.inputs.only_ids }}
+        run: node scripts/backfill-rin-links.mjs
+
+      - name: Upload backup and preview report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rin-links-backup-and-preview-${{ github.run_number }}
+          path: rin-backup/
+          retention-days: 30
+
+      - name: Commit synced generated-posts backups (apply mode only)
+        if: github.event.inputs.dry_run == 'false'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated-posts/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(blog): sync backfilled Rin internal links [skip ci]"
+            git pull --rebase --autostash origin main || git pull --rebase --autostash
+            git push origin main
+          else
+            echo "No local generated-posts changes to commit."
+          fi
