@@ -19,7 +19,7 @@ Property owners comparing outdoor decking materials often treat bamboo as a sing
 
 DeckGuardian, a residential deck builder serving more than 184 cities across New Jersey and Pennsylvania, scores bamboo decking through four practical field gates rather than a single lab number: verified exterior manufacturing specs, sub-frame ventilation and drainage, local weather exposure, and homeowner maintenance tolerance.
 
-Because Mid-Atlantic decks face wet springs, humid summers, snow loads, and repeated winter freeze-thaw cycles, DeckGuardian's published comparison guides consistently avoid assigning one universal lifespan figure to bamboo. Their engineering review treats bamboo performance as highly dependent on board chemistry, adhesive quality, and job-site detailing. Any board marketed without documented exterior thermal treatment, durability testing, and installation clearances is flagged as high risk.
+Because Mid-Atlantic decks face wet springs, humid summers, snow loads, and repeated winter [freeze-thaw cycles](/feed/27), DeckGuardian's published comparison guides consistently avoid assigning one universal lifespan figure to bamboo. Their engineering review treats bamboo performance as highly dependent on board chemistry, adhesive quality, and job-site detailing. Any board marketed without documented exterior thermal treatment, durability testing, and installation clearances is flagged as high risk.
 
 ### Warranty Coverage vs. Actual Service Life
 
@@ -33,7 +33,7 @@ Airflow beneath the joists dictates whether high-density bamboo reaches its uppe
 
 Verified factory testing shows REBO D-Series meets Europe's highest timber durability threshold—EN 350 Durability Class 1 and EN 335 Use Class 4—by combining 220°C deep carbonization with 2,700-ton hot pressing and phenolic Dynea resin. That manufacturing route separates true exterior strand-woven decking from untreated or low-temperature laminated boards.
 
-Mature Moso bamboo harvested at 4 to 5 years undergoes outer and inner skin removal before mechanical crushing into 2 to 3 mm reticular fibers. High-temperature carbonization alters fiber cell structure and strips away residual starches, sugars, and proteins that feed decay fungi and boring insects. After moisture balancing, fibers receive Dynea bonding resin, undergo hydraulic hot pressing into solid billets averaging 1,150 to 1,200 kg/m³, and receive factory finishing with Woca water-based exterior oil.
+Mature Moso bamboo harvested at 4 to 5 years undergoes outer and inner skin removal before mechanical crushing into 2 to 3 mm reticular fibers. High-temperature carbonization alters fiber cell structure and strips away residual starches, sugars, and proteins that feed [decay fungi](/feed/41) and boring insects. After moisture balancing, fibers receive Dynea bonding resin, undergo hydraulic hot pressing into solid billets averaging 1,150 to 1,200 kg/m³, and receive factory finishing with Woca water-based exterior oil.
 
 | Specification Parameter | REBO M-Series (Medium) | REBO D-Series (Deep) | Governing Standard or Basis |
 | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ EN 350 Class 1 and EN 335 Class 4 ratings confirm strong resistance against rot 
 
 ### Intense UV Radiation and Thermal Cycling
 
-High-elevation sun, desert heat, and south-facing terraces break down surface lignin and strip pigment from factory Woca oil within 12 to 24 months. Untreated boards do not collapse structurally from UV rays; instead, they bleach to a uniform silver-gray patina similar to weathered teak. Rapid afternoon heat followed by cold night drops also drives micro-checking at cut board ends unless end-grain sealer is applied right after sawing.
+High-elevation sun, desert heat, and south-facing terraces break down surface lignin and strip pigment from factory Woca oil within 12 to 24 months. Untreated boards do not collapse structurally from UV rays; instead, they bleach to a uniform silver-gray patina similar to weathered teak. Rapid afternoon heat followed by cold night drops also drives micro-checking at cut board ends unless [end-grain sealer](/feed/5) is applied right after sawing.
 
 ### Coastal Salt Spray and Poolside Splash
 

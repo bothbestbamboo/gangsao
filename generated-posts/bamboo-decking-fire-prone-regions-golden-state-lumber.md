@@ -23,7 +23,7 @@ To break that chain of ignition, state and municipal building departments enforc
 
 ### How Density Slows Ember Ignition
 
-Density is the primary physical defense against wildfire ignition in wood and bamboo products. Standard Western Red Cedar measures around 370 to 420 kilograms per cubic meter, and California Redwood sits near 420 to 450 kilograms per cubic meter. Both woods contain abundant internal air pockets that feed oxygen to a burning ember.
+Density is the primary physical defense against wildfire ignition in wood and bamboo products. Standard [Western Red Cedar](/feed/27) measures around 370 to 420 kilograms per cubic meter, and California Redwood sits near 420 to 450 kilograms per cubic meter. Both woods contain abundant internal air pockets that feed oxygen to a burning ember.
 
 By contrast, exterior strand-woven bamboo is compressed under massive hydraulic pressure to reach 1,100 to 1,200 kilograms per cubic meter. Because there is almost no internal void space, heat transfers slowly through the board. When a hot ember lands on high-density bamboo, the surface forms a tight, insulating char layer that starves the underlying fiber of oxygen rather than fueling rapid flame spread.
 
@@ -31,11 +31,11 @@ By contrast, exterior strand-woven bamboo is compressed under massive hydraulic 
 
 Conventional pressure-treated fire-retardant lumber relies on topical or infused chemical salts that can leach out during winter rainstorms, corrode metal hangers, and require periodic reapplication. Leading exterior bamboo manufacturers take a mechanical and thermal route instead.
 
-Manufacturers harvest mature Moso bamboo culms at four to six years of age, shred them into fine fiber bundles, and roast those fibers in controlled kilns at roughly 200 degrees Celsius. This thermal modification process caramelizes and burns away natural starches and sugars. Removing those organic sugars serves two immediate functions: it removes the food source for decay fungi and wood-boring insects, and it stabilizes the cellular structure so the finished board achieves a Class A fire rating natively through density and carbonization.
+Manufacturers harvest mature Moso bamboo culms at four to six years of age, shred them into fine fiber bundles, and roast those fibers in controlled kilns at roughly 200 degrees Celsius. This thermal modification process caramelizes and burns away natural starches and sugars. Removing those organic sugars serves two immediate functions: it removes the food source for [decay fungi](/feed/41) and wood-boring insects, and it stabilizes the cellular structure so the finished board achieves a Class A fire rating natively through density and carbonization.
 
 ## Top Bamboo Decking Options in California
 
-**Key Takeaway:** Golden State Lumber showrooms and regional Northern California yards focus on thermally modified solid strand-woven boards like MOSO Bamboo X-treme and DassoXTR for maximum fire safety, alongside select Class A capped bamboo-composite profiles for low-maintenance projects.
+**Key Takeaway:** Golden State Lumber showrooms and regional Northern California yards focus on thermally modified solid strand-woven boards like [MOSO Bamboo X-treme](/feed/26) and DassoXTR for maximum fire safety, alongside select Class A capped bamboo-composite profiles for low-maintenance projects.
 
 Not all bamboo products belong outdoors. Indoor bamboo flooring uses urea-formaldehyde adhesives and lighter lamination that delaminates after a single wet winter. For exterior decks in fire-prone California counties, contractors must verify that every pallet carries exterior phenolic resin bonding, thermal modification, and active SFM 12-7A-4 documentation.
 

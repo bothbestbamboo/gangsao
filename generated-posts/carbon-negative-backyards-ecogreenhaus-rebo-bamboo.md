@@ -19,17 +19,17 @@ A backyard reaches carbon-negative status only when the carbon stored inside dur
 
 Most conventional yards carry heavy upfront carbon debt before planting begins. Poured Portland cement patios, masonry retaining walls, PVC-wrapped composite decks, and virgin aluminum railings depend on energy-intensive extraction or petrochemical feedstocks. By contrast, fast-growing woody grasses such as Moso bamboo pull carbon dioxide directly into dense stalks during rapid vegetative growth. Harvested on a 4 to 6 year rotation without killing underground rhizomes, the root system regenerates shoots continuously, preserving soil ecosystems while harvested fibers lock carbon inside structural boards.
 
-Honest carbon accounting requires clear system boundaries. A cradle-to-gate ledger measures emissions from plantation growth through factory shipping doors and often appears net-negative for dense bamboo because biogenic storage exceeds processing energy. A cradle-to-grave calculation also adds ocean freight, inland trucking, phenolic binder chemistry, metal fasteners, re-oiling cycles, and end-of-life disposal. Setting bamboo planks over thick concrete slabs erases much of that advantage, which is why EcoGreenHaus-style designs pair bio-based surfaces with low-carbon site work.
+Honest carbon accounting requires clear system boundaries. A cradle-to-gate ledger measures emissions from plantation growth through factory shipping doors and often appears net-negative for dense bamboo because biogenic storage exceeds processing energy. A cradle-to-grave calculation also adds ocean freight, inland trucking, phenolic binder chemistry, metal fasteners, [re-oiling](/feed/40) cycles, and end-of-life disposal. Setting bamboo planks over thick concrete slabs erases much of that advantage, which is why EcoGreenHaus-style designs pair bio-based surfaces with low-carbon site work.
 
 ## Why EcoGreenHaus Specifies REBO Bamboo Systems
 
 EcoGreenHaus favors REBO-class outdoor strand-woven bamboo because indoor laminated bamboo breaks down under rain, frost, and ultraviolet exposure, whereas thermally modified outdoor boards deliver hardwood-grade durability from rapidly renewable grass fiber.
 
-Conventional indoor bamboo flooring glues flat strips suited to climate-controlled rooms. Outdoors, repeated wet-dry cycles stress adhesive seams and invite surface mold. Exterior manufacturers such as REBO Bamboo modify raw fiber structure before compressing dense planks for decking, facade cladding, fencing panels, and substructure beams.
+Conventional indoor bamboo flooring glues flat strips suited to climate-controlled rooms. Outdoors, repeated wet-dry cycles stress adhesive seams and invite surface mold. Exterior manufacturers such as [REBO Bamboo](/feed/39) modify raw fiber structure before compressing dense planks for decking, facade cladding, fencing panels, and substructure beams.
 
 ### Thermal Compression Mechanics
 
-Moso culms are split into fibrous strips, cleaned of starches and sugars that attract insects and fungi, heated in controlled kilns (typically 160 to 200 degrees Celsius depending on tone), treated with exterior phenolic resin, and compressed in high-pressure hydraulic molds. Thermal modification darkens fiber color into warm brown shades while narrowing internal moisture pathways. Compared with raw softwood timber, the interlocked cell matrix slows lateral swelling and boosts surface wear resistance.
+Moso culms are split into fibrous strips, cleaned of starches and sugars that attract insects and fungi, heated in controlled kilns (typically 160 to 200 degrees Celsius depending on tone), treated with exterior phenolic resin, and compressed in high-pressure hydraulic molds. [Thermal modification](/feed/22) darkens fiber color into warm brown shades while narrowing internal moisture pathways. Compared with raw softwood timber, the interlocked cell matrix slows lateral swelling and boosts surface wear resistance.
 
 ### Biogenic Carbon Accounting
 

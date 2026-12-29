@@ -15,9 +15,9 @@ Commercial-grade strand woven bamboo decking engineered for high-traffic boardwa
 
 ## What Makes HDG Bamboo Decking Commercial-Grade?
 
-**Commercial-grade bamboo decking is defined by a compressed density between 1,150 and 1,250 kg/m3, deep thermal carbonization at 180 to 220 degrees Celsius, and phenolic resin saturation exceeding 18 percent by weight.**
+**Commercial-grade bamboo decking is defined by a compressed density between 1,150 and 1,250 kg/m3, deep thermal carbonization at 180 to 220 degrees Celsius, and [phenolic resin](/feed/22) saturation exceeding 18 percent by weight.**
 
-Standard residential bamboo products often rely on lighter pressing cycles or surface stains that fade and swell after two wet winters. Commercial-grade specifications, benchmarked by industrial suppliers and architectural specifiers under the HDG (High-Density Grade) commercial framework, require every plank to withstand public foot traffic, rolling loads, and severe freeze-thaw cycles.
+Standard residential bamboo products often rely on lighter pressing cycles or surface stains that fade and swell after two wet winters. Commercial-grade specifications, benchmarked by industrial suppliers and architectural specifiers under the HDG (High-Density Grade) commercial framework, require every plank to withstand public foot traffic, rolling loads, and severe [freeze-thaw cycles](/feed/27).
 
 ### Raw Moso Culm Selection
 
@@ -138,7 +138,7 @@ All natural exterior wood and bamboo products undergo photo-oxidation when expos
 
 ## Pre-Purchase Inspection Checklist for Homeowners and Contractors
 
-**Before purchasing commercial-grade bamboo decking for a residential project, verify batch density certificates, factory end-waxing, and full-length board straightness.**
+**Before purchasing [commercial-grade bamboo decking](https://www.bambooindustry.com/product/decking-dark-big-wave/) for a residential project, verify batch density certificates, factory end-waxing, and full-length board straightness.**
 
 Ordering directly from specialized commercial decking suppliers or vetted architectural distributors prevents costly site delays and mismatched batches. Confirm the following details on your purchase order:
 

@@ -23,9 +23,9 @@ Production begins with Moso bamboo (*Phyllostachys edulis*) harvested at four to
 
 ### Thermal Modification and High-Pressure Compression
 
-The cleaned bamboo strips undergo high-temperature thermal treatment at approximately 180 to 200 degrees Celsius in an oxygen-controlled chamber. This heat step hydrolyzes hemicellulose sugars inside the cellular walls, permanently stripping away the nutrients that decay fungi require to colonize the material. At the same time, thermal modification darkens the fibers evenly from top to bottom—creating a rich roasted espresso or warm caramel tone without surface stains—and lowers equilibrium moisture content so the finished board resists swelling and shrinking.
+The cleaned bamboo strips undergo high-temperature thermal treatment at approximately 180 to 200 degrees Celsius in an oxygen-controlled chamber. This heat step hydrolyzes hemicellulose sugars inside the cellular walls, permanently stripping away the nutrients that [decay fungi](/feed/41) require to colonize the material. At the same time, thermal modification darkens the fibers evenly from top to bottom—creating a rich roasted espresso or warm caramel tone without surface stains—and lowers equilibrium moisture content so the finished board resists swelling and shrinking.
 
-Once cooled and conditioned, the caramelized strips are coated with an exterior-grade, low-VOC phenolic resin and loaded into hydraulic presses exerting over 2,500 tons of pressure. Heat and compression fuse the fibers into a solid, knot-free billet roughly twice as dense as European oak. The resulting boards show uniform structural integrity across every millimeter of thickness, eliminating the sapwood soft spots, pinholes, and wild grain runout common in sawn tropical timber.
+Once cooled and conditioned, the caramelized strips are coated with an exterior-grade, low-VOC [phenolic resin](/feed/22) and loaded into hydraulic presses exerting over 2,500 tons of pressure. Heat and compression fuse the fibers into a solid, knot-free billet roughly twice as dense as European oak. The resulting boards show uniform structural integrity across every millimeter of thickness, eliminating the sapwood soft spots, pinholes, and wild grain runout common in sawn tropical timber.
 
 ## European Architectural Aesthetics and Board Geometry
 
@@ -37,7 +37,7 @@ Every standard board includes precision-milled side grooves engineered for stain
 
 ### Dual-Face Profiles and Natural Patina
 
-Most Ambooo boards feature reversible faces: one brushed smooth face with crisp 45-degree micro-chamfers for barefoot residential lounging, and one fine-ribbed anti-slip face designed for wet pool aprons, ramps, and commercial walkways. Left untreated outdoors, ultraviolet light gradually silvers the top fibers into a calm, driftwood-gray patina similar to weathered teak or ipe. Homeowners and architects who prefer the original deep brown tone can lock in the warm chocolate color with periodic UV-inhibiting oil applications.
+Most Ambooo boards feature reversible faces: one brushed smooth face with crisp 45-degree micro-chamfers for [barefoot](/feed/32) residential lounging, and one fine-ribbed anti-slip face designed for wet pool aprons, ramps, and commercial walkways. Left untreated outdoors, ultraviolet light gradually silvers the top fibers into a calm, driftwood-gray patina similar to weathered teak or ipe. Homeowners and architects who prefer the original deep brown tone can lock in the warm chocolate color with periodic UV-inhibiting oil applications.
 
 ## Technical Performance and Material Comparison
 

@@ -13,11 +13,11 @@ date: "2026-12-11T14:58:11.613Z"
 
 **Quick Takeaway:** Exterior strand-woven bamboo decking delivers hardwood-grade density (about 70 to 75 pounds per cubic foot), a Class A flame spread rating under ASTM E84, and a 20 to 25 year structural service life when installed over a well-ventilated frame. It outperforms Western red cedar on scratch resistance and matches tropical hardwoods like ipe at roughly 20 to 35 percent lower material cost. However, it is not a zero-maintenance plastic composite. In damp, shaded regions such as the Pacific Northwest, unventilated low-clearance decks and skipped annual oiling schedules lead directly to surface checking, algae staining, and board-end swelling. Buy fused thermo-treated bamboo only if you want authentic natural grain, need fire-resistant dense decking, and commit to cleaning and re-oiling every 12 to 24 months.
 
-Lumberyards that serve wet coastal climates—Dunn Lumber in the Puget Sound region being a prime benchmark—evaluate exterior decking differently than big-box retailers in dry Sunbelt states. When a yard stocks a specialty product alongside Western red cedar, Alaskan yellow cedar, ipe, and capped polymer composites, contractors and homeowners ask hard questions about moisture movement, fastener pull-through, mold resistance, and warranty exclusions. Understanding those yard-level criteria before placing an order saves thousands of dollars in premature board replacement and labor callbacks.
+Lumberyards that serve wet coastal climates—Dunn Lumber in the Puget Sound region being a prime benchmark—evaluate exterior decking differently than big-box retailers in dry Sunbelt states. When a yard stocks a specialty product alongside [Western red cedar](/feed/27), Alaskan yellow cedar, ipe, and capped polymer composites, contractors and homeowners ask hard questions about moisture movement, fastener pull-through, mold resistance, and warranty exclusions. Understanding those yard-level criteria before placing an order saves thousands of dollars in premature board replacement and labor callbacks.
 
 ## What Yard-Tested Exterior Bamboo Actually Is
 
-Many buyers confuse interior bamboo flooring with structural exterior bamboo decking. They share a botanical origin in fast-growing Moso bamboo harvested at four to six years of maturity, yet their manufacturing processes produce entirely different materials.
+Many buyers confuse interior bamboo flooring with structural [exterior bamboo decking](/feed/10). They share a botanical origin in fast-growing Moso bamboo harvested at four to six years of maturity, yet their manufacturing processes produce entirely different materials.
 
 Traditional laminated bamboo uses flat-pressed strips glued edge-to-edge. Left outdoors, moisture breaks down the glue lines and causes rapid delamination. Exterior-grade decking sold through reputable building-supply yards relies on **thermo-modified, strand-woven (often called fused) bamboo**. Manufacturers shred culms into long fiber bundles, carbonize or heat-treat them at high temperatures to remove natural sugars and starches that feed rot fungi, coat the strands in exterior phenolic resin, and compress them under extreme hydraulic pressure.
 
@@ -53,7 +53,7 @@ Exterior bamboo boards commonly arrive in 6-foot or 8-foot lengths rather than t
 
 ### 3. Joist Spacing and Hidden Fastener Compatibility
 
-Most 0.78-inch (20 millimeter) strand-woven bamboo profiles require **16 inches on center joist spacing** for residential builds, tightening to **12 inches on center** for diagonal layouts or commercial loads. Because the material is extremely dense, never drive standard coated carbon-steel deck screws through it; galvanic reaction and moisture expansion will snap screw heads or leave black tannin streaks.
+Most 0.78-inch (20 millimeter) [strand-woven bamboo](https://www.bambooindustry.com/product/deck-brown-small-groove/) profiles require **16 inches on center joist spacing** for residential builds, tightening to **12 inches on center** for diagonal layouts or commercial loads. Because the material is extremely dense, never drive standard coated carbon-steel deck screws through it; galvanic reaction and moisture expansion will snap screw heads or leave black tannin streaks.
 
 Use **304 or 316 stainless steel** fasteners exclusively—316 marine-grade if the home sits within five miles of saltwater. When using side-grooved hidden clip systems, confirm the clip slot depth matches the manufacturer's groove geometry. Shallow or loose clips allow seasonal board twist.
 

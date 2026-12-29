@@ -15,7 +15,7 @@ Retail plank pricing for thermally modified strand-woven bamboo decking covers o
 
 ## Sticker Price Versus Installed Project Reality
 
-Evaluating bamboo decking strictly by its per-square-foot plank price hides the accessories and site conditions required to keep high-density exterior boards flat, fastened, and under warranty. In Dunn Lumber showrooms across the Seattle area, decking specialists consistently guide buyers to evaluate the complete assembly rather than comparing bare board stickers against Western Red Cedar or capped composite planks. Densified bamboo offers Class A fire ratings, Wildland-Urban Interface compliance, and structural service lives of 25 years or more, yet those advantages depend on pairing the planks with corrosion-resistant hardware and disciplined installation prep.
+Evaluating bamboo decking strictly by its per-square-foot plank price hides the accessories and site conditions required to keep high-density exterior boards flat, fastened, and under warranty. In [Dunn Lumber](/feed/31) showrooms across the Seattle area, decking specialists consistently guide buyers to evaluate the complete assembly rather than comparing bare board stickers against Western Red Cedar or capped composite planks. Densified bamboo offers Class A fire ratings, Wildland-Urban Interface compliance, and structural service lives of 25 years or more, yet those advantages depend on pairing the planks with corrosion-resistant hardware and disciplined installation prep.
 
 The table below breaks down realistic installed expenses for a standard 300-square-foot elevated residential deck built with 3/4-inch by 5-1/2-inch fused strand-woven bamboo boards.
 
@@ -33,7 +33,7 @@ When existing framing must be replaced or a brand-new structural ledger and foot
 
 ## Hardware and Fastener Expenses Contractors Flag
 
-Standard epoxy-coated deck screws snap, strip, or corrode inside densified bamboo rated between 1,150 and 1,200 kilograms per cubic meter, forcing buyers to budget $1.50 to $2.50 per square foot for specialized stainless hardware before installation starts. Because strand-woven bamboo is denser than Brazilian Ipe and generates high lateral torque during seasonal humidity shifts, low-grade fasteners fail quickly.
+Standard epoxy-coated deck screws snap, strip, or corrode inside densified bamboo rated between 1,150 and 1,200 kilograms per cubic meter, forcing buyers to budget $1.50 to $2.50 per square foot for specialized stainless hardware before installation starts. Because strand-woven bamboo is denser than [Brazilian Ipe](/feed/43) and generates high lateral torque during seasonal humidity shifts, low-grade fasteners fail quickly.
 
 ### Proprietary Hidden Clip Systems
 
@@ -41,7 +41,7 @@ Grooved bamboo planks rely on dedicated side-channel clips that maintain a unifo
 
 ### Face-Screwing and Pre-Drilling Costs
 
-Even decks built primarily with hidden fasteners still require face-screwing on stair treads, picture-frame borders, fascia trim, and ripped final rows. Driving a screw directly into fused bamboo without pre-drilling splits the fibers or shears the screw head. Installers must pre-drill every hole to roughly 80 percent of the screw diameter using hardened 410 or marine-grade 316 stainless steel trim screws. Adding countersunk bamboo plug kits to conceal perimeter fasteners increases both hardware expense and labor hours, particularly around multi-level stairs and wrap-around edges.
+Even decks built primarily with [hidden fasteners](/feed/38) still require face-screwing on stair treads, picture-frame borders, fascia trim, and ripped final rows. Driving a screw directly into fused bamboo without pre-drilling splits the fibers or shears the screw head. Installers must pre-drill every hole to roughly 80 percent of the screw diameter using hardened 410 or marine-grade 316 stainless steel trim screws. Adding countersunk bamboo plug kits to conceal perimeter fasteners increases both hardware expense and labor hours, particularly around multi-level stairs and wrap-around edges.
 
 ## Tooling Wear and Fabrication Overhead
 

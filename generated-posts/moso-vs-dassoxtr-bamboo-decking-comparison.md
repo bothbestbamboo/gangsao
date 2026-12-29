@@ -16,9 +16,9 @@ date: "2026-12-06T08:27:04.780Z"
 Choosing between MOSO Bamboo X-treme and dassoXTR comes down to regional logistics, specific profile geometries, and aesthetic requirements. Mechanically and chemically, both brands manufacture modified, high-density exterior bamboo that outperforms most tropical hardwoods, including Ipe and Cumaru, in dimensional stability and fire performance.
 
 *   **Select MOSO Bamboo X-treme** if your project requires extensively audited European Environmental Product Declarations (EPDs), verified cradle-to-grave carbon-negative documentation, or standardized integration with European sub-construction systems. MOSO delivers a slightly darker, richer chocolate-brown initial color tone and provides consistent performance across massive municipal and commercial public works throughout Europe and North America.
-*   **Select dassoXTR** if you require versatile profile options, such as reversible smooth and reeded faces on a single board, wider residential availability across North American lumber yards, or specific project compatibility with matching exterior soffits, cladding, and porch flooring systems. 
+*   **Select [dassoXTR](/feed/41)** if you require versatile profile options, such as reversible smooth and reeded faces on a single board, wider residential availability across North American lumber yards, or specific project compatibility with matching exterior soffits, cladding, and porch flooring systems. 
 
-Both products achieve Class A flame spread ratings without chemical fire-retardant dips, offer Class 1 durability ratings under European Standard EN 350, and resist fungal decay in ground-contact-adjacent environments.
+Both products achieve [Class A flame spread](/feed/33) ratings without chemical fire-retardant dips, offer Class 1 durability ratings under European Standard EN 350, and resist fungal decay in ground-contact-adjacent environments.
 
 ---
 
@@ -49,7 +49,7 @@ The following table provides verified engineering metrics, physical testing stan
 
 To evaluate how these products survive severe weather cycles, you must understand how each manufacturer alters the cellular biology of raw bamboo.
 
-Raw bamboo culms contain high concentrations of starch, hemicellulose, and sugar. These compounds serve as food sources for wood-decay fungi, mold, and subterranean termites. Untreated bamboo rots within two years when exposed to outdoor soil and rain.
+Raw bamboo culms contain high concentrations of starch, hemicellulose, and sugar. These compounds serve as food sources for wood-decay fungi, mold, and [subterranean termites](/feed/32). Untreated bamboo rots within two years when exposed to outdoor soil and rain.
 
 ### MOSO Thermo-Density Engineering
 MOSO subjects split bamboo strips to a proprietary two-step thermal treatment combined with extreme mechanical pressure:

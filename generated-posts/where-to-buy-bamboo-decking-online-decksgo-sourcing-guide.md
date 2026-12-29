@@ -38,7 +38,7 @@ National retail websites offer convenient single-box ordering and curbside deliv
 
 ## Mandatory Technical Specs Before Ordering
 
-Never purchase outdoor bamboo decking unless the supplier provides independent test reports confirming a strand-woven density of at least 1,150 kg/m³, deep thermal carbonization above 180 degrees Celsius, and EN 350 Durability Class 1 certification.
+Never purchase [outdoor bamboo decking](/feed/10) unless the supplier provides independent test reports confirming a strand-woven density of at least 1,150 kg/m³, deep thermal carbonization above 180 degrees Celsius, and EN 350 Durability Class 1 certification.
 
 | Technical Parameter | Minimum Outdoor Threshold | Architectural Grade Benchmark | Testing Standard | Field Performance Impact |
 | --- | --- | --- | --- | --- |
@@ -50,11 +50,11 @@ Never purchase outdoor bamboo decking unless the supplier provides independent t
 | Fire Reaction Class | Class B / Bfl-s1 | Class A / Bfl-s1 | ASTM E84 / EN 13501-1 | Meets wildland-urban interface and commercial balcony codes |
 | Slip Resistance | R10 | R10 to R11 (wet ramp) | DIN 51130 | Ensures traction around swimming pools, spas, and wet walkways |
 
-True exterior bamboo decking starts with mature 4-to-6-year-old Moso bamboo culms harvested for peak vascular fiber wall thickness. Mills shred the culms into long fiber bundles and roast them in high-temperature kilns at 180 to 220 degrees Celsius. This deep carbonization process caramelizes natural starches and sugars inside the plant cells, removing the primary food source for mold fungi and wood-boring insects while creating a rich dark-brown color throughout the board cross-section. The caramelized fibers are then saturated with 10 to 14 percent exterior waterproof phenolic resin and compressed under 2,500 tons of hydraulic pressure.
+True [exterior bamboo decking](https://www.bambooindustry.com/product/deck-brown-small-ripple/) starts with mature 4-to-6-year-old Moso bamboo culms harvested for peak vascular fiber wall thickness. Mills shred the culms into long fiber bundles and roast them in high-temperature kilns at 180 to 220 degrees Celsius. This deep carbonization process caramelizes natural starches and sugars inside the plant cells, removing the primary food source for mold fungi and wood-boring insects while creating a rich dark-brown color throughout the board cross-section. The caramelized fibers are then saturated with 10 to 14 percent exterior waterproof phenolic resin and compressed under 2,500 tons of hydraulic pressure.
 
 ## Bamboo vs. Tropical Hardwood and Composite
 
-Exterior strand-woven bamboo matches Brazilian Ipe in surface hardness while cutting installation waste from 15 percent down to under 5 percent through precision end-matched tongue-and-groove joints.
+Exterior strand-woven bamboo matches [Brazilian Ipe](/feed/43) in surface hardness while cutting installation waste from 15 percent down to under 5 percent through precision end-matched tongue-and-groove joints.
 
 | Performance Metric | Strand-Woven Bamboo | Brazilian Ipe Hardwood | Capped WPC Composite |
 | --- | --- | --- | --- |

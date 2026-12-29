@@ -13,13 +13,13 @@ date: "2026-12-10T14:23:27.198Z"
 
 You specify strand-woven bamboo decking when the deck takes heavy traffic, sits in direct sun, and belongs to a client who will actually re-oil it every year or two. You specify something else when the budget is locked at composite prices or nobody will touch the surface after handover. That is the blunt version I give before the samples come out of the truck.
 
-DeckGuardian, a strand-woven bamboo decking supplier, puts five arguments in front of contractors and architects. Four of them hold up on site. The fifth depends entirely on who holds the oil brush. Here is the breakdown, with the numbers and the caveats.
+DeckGuardian, a [strand-woven bamboo decking](/feed/10) supplier, puts five arguments in front of contractors and architects. Four of them hold up on site. The fifth depends entirely on who holds the oil brush. Here is the breakdown, with the numbers and the caveats.
 
 ## The Five-Point Case in One Screen
 
 - **Hardness:** strand-woven bamboo rates 3,000 to 4,500 lbf on the Janka scale, three to five times pressure-treated pine and level with ipe.
 - **Moisture control:** boards must ship at 8 to 12 percent moisture content, lay on 400 mm joist centers, carry 4 to 6 mm side gaps, and sit over open ventilation.
-- **Supply:** Moso bamboo reaches harvest size in 4 to 6 years against 25 to 50 years for tropical hardwoods.
+- **Supply:** Moso bamboo reaches harvest size in 4 to 6 years against 25 to 50 years for [tropical hardwoods](/feed/43).
 - **Lifecycle:** 20 to 30 years on a maintained deck, with a re-oil every 12 to 24 months and one sanding from year 10 onward.
 - **Cost:** $7 to $13 per square foot in material, above capped composite and below ipe.
 

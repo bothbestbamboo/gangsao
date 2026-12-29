@@ -40,15 +40,15 @@ In northern latitudes and mountain zones, winter weather subjects decks to dozen
 
 Western Red Cedar has a porous, open cellular structure. Even when sealed, micro-checks open along the grain after one or two winters. Meltwater infiltrates those hairline cracks, freezes, and pries fibers apart from the inside. Over five to eight winters, cedar boards develop deep surface checking, lifted splinters, and soft spots around screw heads where standing water lingers.
 
-REBO bamboo is engineered differently. Raw Moso bamboo (*Phyllostachys edulis*) strips are crushed into fiber bundles, heat-treated, and compressed under extreme tonnage with exterior-grade phenolic resin. That manufacturing process collapses open vascular cavities. Because free water cannot penetrate deep into the board core, freeze-thaw expansion stays negligible, keeping board profiles flat and intact after harsh winters.
+REBO bamboo is engineered differently. Raw Moso bamboo (*Phyllostachys edulis*) strips are crushed into fiber bundles, heat-treated, and compressed under extreme tonnage with exterior-grade [phenolic resin](/feed/22). That manufacturing process collapses open vascular cavities. Because free water cannot penetrate deep into the board core, freeze-thaw expansion stays negligible, keeping board profiles flat and intact after harsh winters.
 
 ### Intense UV Exposure, Heat, and Wildfire Risk
 
 High-altitude plateaus, desert states, and sun-baked southern exposures destroy surface lignin rapidly. Ultraviolet radiation breaks down the natural polymers binding wood fibers together, leaving unprotected surfaces gray and friable. Once rain washes away the degraded top layer, fresh wood underneath faces the same cycle.
 
-On low-density cedar, intense sun creates severe moisture gradients between the scorched top face and the shaded underside. That differential shrinkage causes boards to cup upward at the edges, pulling deck screws loose or snapping fastener heads. Furthermore, dry heat overlaps directly with wildfire seasons. Untreated cedar ignites readily from windborne embers, often failing strict Wildland-Urban Interface (WUI) building codes without expensive chemical fire-retardant treatments that eventually leach out in rain.
+On low-density cedar, intense sun creates severe moisture gradients between the scorched top face and the shaded underside. That differential shrinkage causes boards to cup upward at the edges, pulling deck screws loose or snapping fastener heads. Furthermore, dry heat overlaps directly with wildfire seasons. Untreated cedar ignites readily from windborne embers, often failing strict Wildland-Urban Interface ([WUI](/feed/33)) building codes without expensive chemical fire-retardant treatments that eventually leach out in rain.
 
-REBO bamboo achieves an ASTM E84 Class A and Euroclass Bfl-s1 fire rating inherently through its compressed fiber density and phenolic bonding, without relying on temporary surface sprays. Under intense UV rays, REBO boards still weather to a natural silver-gray patina if left unoiled, much like ipe or teak, yet the dense sub-surface remains hard and stable without severe cupping or splintering.
+[REBO bamboo](/feed/39) achieves an ASTM E84 Class A and Euroclass Bfl-s1 fire rating inherently through its compressed fiber density and phenolic bonding, without relying on temporary surface sprays. Under intense UV rays, REBO boards still weather to a natural silver-gray patina if left unoiled, much like ipe or teak, yet the dense sub-surface remains hard and stable without severe cupping or splintering.
 
 ### Coastal Humidity, Salt Spray, and Fungal Decay
 

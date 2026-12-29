@@ -82,9 +82,9 @@ Concrete requires insulated blankets or propane heaters below 40 degrees Fahrenh
 
 ## Why Foundation Rigidity Matters for Bamboo Decking
 
-**Key Takeaway:** Thermally modified strand-woven bamboo decking weighs more than double standard cedar per square foot and relies on rigid footings to keep hidden clips and joints flush.
+**Key Takeaway:** Thermally modified [strand-woven bamboo decking](/feed/10) weighs more than double standard cedar per square foot and relies on rigid footings to keep hidden clips and joints flush.
 
-Exterior strand-woven bamboo decking measures roughly 1,150 to 1,200 kilograms per cubic meter (72 to 75 lb/ft3), compared with 350 to 390 kilograms per cubic meter for Western red cedar. At 20 mm plank thickness, solid bamboo adds 4.7 to 4.9 psf of dead load, compared with 1.8 to 2.0 psf for standard 1-inch-thick cedar. Both fit safely inside IRC residential deck assumptions (10 psf dead load plus 40 psf live load), yet pergolas, grills, and planters concentrate heavy point loads on perimeter footings.
+Exterior strand-woven bamboo decking measures roughly 1,150 to 1,200 kilograms per cubic meter (72 to 75 lb/ft3), compared with 350 to 390 kilograms per cubic meter for [Western red cedar](/feed/27). At 20 mm plank thickness, solid bamboo adds 4.7 to 4.9 psf of dead load, compared with 1.8 to 2.0 psf for standard 1-inch-thick cedar. Both fit safely inside IRC residential deck assumptions (10 psf dead load plus 40 psf live load), yet pergolas, grills, and planters concentrate heavy point loads on perimeter footings.
 
 ### Protecting Hidden Clips and End-Matched Joints
 
@@ -112,7 +112,7 @@ Digging 24-inch pier holes near mature trees severs anchor roots and leaves alka
 2. Request 811 utility locates at least three business days prior to drilling or rotating steel near gas or electrical lines.
 3. Confirm whether inspectors require a signed torque-and-depth log for every pile.
 4. Specify diagonal lateral bracing for freestanding decks or platforms over 4 feet high.
-5. Check bracket plumbness and positive fastener seating before setting beams for bamboo or composite decking.
+5. Check bracket plumbness and positive fastener seating before setting beams for bamboo or [composite decking](/feed/29).
 
 ## Choosing the Right Foundation for Your Build
 

@@ -18,10 +18,10 @@ Outdoor decks fail for predictable physical reasons. Within three to five season
 Most premature deck callbacks trace back to three mechanical and biological pathways: ultraviolet breakdown, uneven moisture cycling, and fungal decay. Identifying which stress hits first separates harmless cosmetic aging from structural risk.
 
 - **Fading and peeling:** Solar UV degrades lignin in timber and weakens pigments in low-grade composites. Painted or film-forming coatings blister once moisture pushes beneath the surface, leaving patchy decks that require stripping before refinishing.
-- **Warping, cupping, and twisting:** Timber behaves hygroscopically. When the top face bakes in afternoon sun while the underside sits over damp soil, uneven shrinkage bends the plank across its width. Irregular grain twists boards and shears brittle screws.
+- **Warping, [cupping](/feed/5), and twisting:** Timber behaves hygroscopically. When the top face bakes in afternoon sun while the underside sits over damp soil, uneven shrinkage bends the plank across its width. Irregular grain twists boards and shears brittle screws.
 - **Rot, mold, and insects:** Untreated sapwood and starch-rich fibers feed decay fungi, mildew, and termites. Once fungal attack enters end grain or wet joist tops, structural strength drops fast.
 
-Low-cost composites resist rot, yet many still sag in summer heat, scratch permanently, or fade unevenly across shaded zones. Tropical hardwoods like Ipe perform well structurally, though uneven grading and tightening supply complicate commercial jobs.
+Low-cost composites resist rot, yet many still sag in summer heat, scratch permanently, or fade unevenly across shaded zones. [Tropical hardwoods](/feed/43) like Ipe perform well structurally, though uneven grading and tightening supply complicate commercial jobs.
 
 ## How Fused Bamboo Resists Breakdown
 
@@ -29,7 +29,7 @@ dassoXTR restructures harvested Moso bamboo fibers through heat, resin, and pres
 
 ### Thermal Modification Starves Decay
 
-Mature Moso bamboo, typically 4 to 6 years old, is split into uniform strips and treated under controlled heat, roughly in the 180 to 220°C range depending on manufacturing stage. Thermal modification breaks down hemicellulose, sugars, and starches stored in raw stalks. Removing those nutrients removes the primary food source for mold, fungi, and wood-boring insects while lowering the board's affinity for water.
+Mature Moso bamboo, typically 4 to 6 years old, is split into uniform strips and treated under controlled heat, roughly in the 180 to 220°C range depending on manufacturing stage. [Thermal modification](/feed/22) breaks down hemicellulose, sugars, and starches stored in raw stalks. Removing those nutrients removes the primary food source for mold, fungi, and wood-boring insects while lowering the board's affinity for water.
 
 ### High Density Locks Board Geometry
 

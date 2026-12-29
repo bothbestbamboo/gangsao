@@ -17,7 +17,7 @@ Most callbacks on outdoor bamboo decks start beneath the boards, not inside the 
 
 **Ambooo-class strand-woven bamboo behaves like a high-density engineered hardwood rather than plastic composite: it feels rigid underfoot, resists compression dents well, and still responds gradually to moisture balance between its upper and lower faces.**
 
-Manufacturers thermally treat shredded bamboo strips to lower free sugars, then hot-press the fibers with exterior resin into solid planks reaching roughly 1,150 to 1,250 kg/m3 in density. That density rivals demanding tropical hardwoods, yet the natural fiber bundle still breathes slightly across wet winters and dry summers. Typical benchmarks below vary by specific board profile, regional climate, and finish maintenance.
+Manufacturers thermally treat shredded bamboo strips to lower free sugars, then hot-press the fibers with exterior resin into solid planks reaching roughly 1,150 to 1,250 kg/m3 in density. That density rivals demanding [tropical hardwoods](/feed/43), yet the natural fiber bundle still breathes slightly across wet winters and dry summers. Typical benchmarks below vary by specific board profile, regional climate, and finish maintenance.
 
 | Material Metric | Ambooo-Class Bamboo | Capped Composite | Dense Tropical Hardwood |
 | :--- | :--- | :--- | :--- |
@@ -38,7 +38,7 @@ Standard exterior bamboo profiles around 18 to 20 mm thick span reliably over 40
 
 ### Ground Clearance and Cross-Ventilation
 
-Stagnant humid air under a low deck drives bottom-side swelling faster than rain wets the top. Above bare soil or landscaping fabric, keep at least 100 to 150 mm of open air beneath the joists with at least two opposing sides unobstructed for cross-breezes. Over sloped, poured concrete slabs with clean perimeter outlets, low-profile batten frames can sit down around 40 to 50 mm as long as water paths stay clear. Avoid sealing the deck skirt tightly with solid masonry or solid planter walls; slatted fascia boards and a clean perimeter vent gap help damp air escape before cupping starts.
+Stagnant humid air under a low deck drives bottom-side swelling faster than rain wets the top. Above bare soil or landscaping fabric, keep at least 100 to 150 mm of open air beneath the joists with at least two opposing sides unobstructed for cross-breezes. Over sloped, poured concrete slabs with clean perimeter outlets, low-profile batten frames can sit down around 40 to 50 mm as long as water paths stay clear. Avoid sealing the deck skirt tightly with solid masonry or solid planter walls; slatted fascia boards and a clean perimeter vent gap help damp air escape before [cupping](/feed/5) starts.
 
 ### Slope Planning and End-Grain Drainage
 

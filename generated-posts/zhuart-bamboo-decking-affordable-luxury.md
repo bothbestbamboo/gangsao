@@ -15,11 +15,11 @@ Zhuart bamboo decking delivers the structural density and deep grain aesthetics 
 
 ## The Engineering Behind Zhuart Bamboo
 
-Standard bamboo cane in its raw state decays rapidly when exposed to outdoor moisture and fungal pathogens. Zhuart bamboo bypasses this vulnerability through a patented thermo-mechanical manufacturing sequence that fundamentally alters the plant's cellular structure.
+Standard bamboo cane in its raw state decays rapidly when exposed to outdoor moisture and fungal pathogens. [Zhuart](/feed/38) bamboo bypasses this vulnerability through a patented thermo-mechanical manufacturing sequence that fundamentally alters the plant's cellular structure.
 
 The process begins with mature Moso bamboo (*Phyllostachys edulis*), harvested at five to seven years of age when fiber tensile strength peaks. The culms are stripped, split into longitudinal strands, and subjected to a multi-stage thermal treatment chamber running between 200°C and 220°C. This pyrolysis cycle strips out hemicellulose, starches, and natural sugars—the primary nutrient sources for rot-causing fungi, mold, and termites.
 
-Following heat treatment, the carbonized fibers are saturated in a marine-grade phenolic resin matrix, placed into multi-thousand-ton hydraulic presses, and cured under intense heat. The output is a high-density consolidated billet exceeding 1,200 kg/m³. When milled into decking profiles, this material exhibits virtually zero directional grain weakness, high shear strength, and minimal seasonal expansion along its longitudinal axis.
+Following heat treatment, the carbonized fibers are saturated in a marine-grade [phenolic resin](/feed/22) matrix, placed into multi-thousand-ton hydraulic presses, and cured under intense heat. The output is a high-density consolidated billet exceeding 1,200 kg/m³. When milled into decking profiles, this material exhibits virtually zero directional grain weakness, high shear strength, and minimal seasonal expansion along its longitudinal axis.
 
 ## Technical Specifications: Zhuart Bamboo vs. Competing Decking
 
@@ -50,7 +50,7 @@ Because the bamboo fibers run parallel and are locked into an impermeable resin 
 Most Zhuart profiles feature precision end-matched tongue-and-groove milling. This detail allows contractors to join board ends between joists rather than forcing every seam onto a double-joist layout. This cuts framing timber consumption by roughly 10% to 15% and accelerates deck board placement by up to 25%.
 
 ### Thermal Dissipation
-Plastic capped composites retain surface heat, frequently reaching temperatures exceeding 65°C on hot summer afternoons, making them uncomfortable for bare feet. Zhuart bamboo behaves like high-density natural timber; its cellular heat capacity allows for passive thermal shedding, keeping surface temperatures 10°C to 15°C cooler than dark-colored PVC decking under identical solar exposure.
+Plastic [capped composites](/feed/29) retain surface heat, frequently reaching temperatures exceeding 65°C on hot summer afternoons, making them uncomfortable for bare feet. Zhuart bamboo behaves like high-density natural timber; its cellular heat capacity allows for passive thermal shedding, keeping surface temperatures 10°C to 15°C cooler than dark-colored PVC decking under identical solar exposure.
 
 ## Complete Cost-Benefit and Lifecycle Analysis
 

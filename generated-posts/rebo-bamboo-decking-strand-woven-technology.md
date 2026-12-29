@@ -9,13 +9,13 @@ date: "2026-12-04T07:55:50.505Z"
 
 REBO bamboo decking is a strand-woven bamboo board made by shredding bamboo culms into strands, blending them with exterior-grade resin, and pressing the mix under heat and pressure. The result is a dense, stable deck board with a natural wood appearance and a smaller tropical-hardwood footprint than ipe or teak. It is a strong choice for ventilated residential decks, roof terraces, pool surrounds with good drainage, and covered outdoor spaces where the owner will accept routine cleaning and periodic re-oiling.
 
-It is not a zero-maintenance board, and it should not be installed in direct soil contact, permanently wet conditions, or any build-up that traps moisture. The specification details matter more than the brochure finish: joist spacing, ventilation, end gaps, stainless fasteners, and sealed cut edges decide whether the deck performs for two decades or develops cupping, staining, and raised grain.
+It is not a zero-maintenance board, and it should not be installed in direct soil contact, permanently wet conditions, or any build-up that traps moisture. The specification details matter more than the brochure finish: joist spacing, ventilation, end gaps, stainless fasteners, and sealed cut edges decide whether the deck performs for two decades or develops [cupping](/feed/5), staining, and raised grain.
 
 ## What Strand-Woven Technology Does to Bamboo
 
 Bamboo is a grass. In its natural culm form, it absorbs and releases moisture readily, and a plain bamboo board would be a poor candidate for an exposed deck. Strand-woven technology changes that behavior by breaking the culm down into fibrous strands, saturating them with resin, and consolidating them into a dense block that is milled into decking profiles.
 
-That process reduces the natural variability of bamboo. Knots, nodes, and grain direction are no longer the dominant structural features. The board behaves more like a dense engineered timber than a strip of bamboo. Typical strand-woven bamboo decking densities fall around 1,100 to 1,200 kilograms per cubic meter, which is much denser than pressure-treated pine and close to many dense hardwoods.
+That process reduces the natural variability of bamboo. Knots, nodes, and grain direction are no longer the dominant structural features. The board behaves more like a dense engineered timber than a strip of bamboo. Typical [strand-woven bamboo decking](/feed/10) densities fall around 1,100 to 1,200 kilograms per cubic meter, which is much denser than pressure-treated pine and close to many dense hardwoods.
 
 Density alone does not make a deck board durable. For outdoor use, the resin system, heat treatment, surface coating, and edge sealing matter just as much. A strand-woven bamboo board must be made with an exterior-grade adhesive and a finish that can handle ultraviolet exposure and repeated wetting and drying. When comparing REBO boards, ask for the current datasheet, the recommended joist spacing, the fastener system, and the maintenance schedule rather than relying on a single hardness number.
 
@@ -49,7 +49,7 @@ Acclimation matters. Let the boards settle in a shaded, ventilated area on site 
 
 ## Climate Behavior: Where It Performs and Where It Needs Help
 
-In wet climates, strand-woven bamboo decking performs best when water can leave quickly. Slope the substructure slightly away from the house, keep gaps clear, and avoid tight miters and nested joints that hold moisture. Pool decks need particular attention to splash zones, chemistry, and drainage. Chlorinated water and salt water are not the same, and both place more demand on the finish and fasteners than a covered residential deck.
+In wet climates, [strand-woven bamboo decking](https://www.bambooindustry.com/product/deck-dark-flat-side/) performs best when water can leave quickly. Slope the substructure slightly away from the house, keep gaps clear, and avoid tight miters and nested joints that hold moisture. Pool decks need particular attention to splash zones, chemistry, and drainage. Chlorinated water and salt water are not the same, and both place more demand on the finish and fasteners than a covered residential deck.
 
 In dry climates, the main risks are ultraviolet fading and surface drying. A quality oil or factory coating slows moisture exchange and reduces the grey, dry look that comes from unprotected sun exposure. Boards may shrink slightly as they lose moisture, which is why tight installation is a mistake. The gap that looks generous in winter may be the gap that prevents buckling in summer.
 

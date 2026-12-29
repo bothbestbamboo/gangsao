@@ -19,11 +19,11 @@ Traditional woodworking communities question bamboo decking mostly because early
 
 Twenty years ago, exterior bamboo earned a rough reputation across North America and Europe. Early imports relied on horizontal or vertical glued strips bound with adhesives poorly suited for full weather exposure. Hit by heavy rain, snow loads, and summer sun, those early planks swelled, delaminated, and developed black surface mold within two to three winters. Experienced framers remember tearing out failed decks, and jobsite memories last far longer than marketing brochures.
 
-Current exterior bamboo decking shares almost nothing structurally with those early boards. Manufacturers harvest mature Moso bamboo culms at 4 to 6 years of age, shred the stalks into fine fibers, and thermally modify them at temperatures around 200 degrees Celsius. That controlled heat treatment caramelizes and breaks down natural sugars and hemicellulose, removing the food sources that attract decay fungi and wood-boring insects. Factories then saturate the dried fiber bundles with exterior-grade phenolic resin and compress them under intense hydraulic pressure. The finished billet reaches a density heavier than oak, cedar, or treated pine, moving bamboo from a specialty novelty into heavy-duty exterior decking.
+Current [exterior bamboo decking](/feed/10) shares almost nothing structurally with those early boards. Manufacturers harvest mature Moso bamboo culms at 4 to 6 years of age, shred the stalks into fine fibers, and thermally modify them at temperatures around 200 degrees Celsius. That controlled heat treatment caramelizes and breaks down natural sugars and hemicellulose, removing the food sources that attract decay fungi and wood-boring insects. Factories then saturate the dried fiber bundles with exterior-grade phenolic resin and compress them under intense hydraulic pressure. The finished billet reaches a density heavier than oak, cedar, or treated pine, moving bamboo from a specialty novelty into heavy-duty exterior decking.
 
 ## Bamboo Decking vs Timber and Composite Specs
 
-Thermally modified strand-woven bamboo sits between domestic softwoods and tropical hardwoods on material price while matching or exceeding ipe on density, fire classification, and structural stability.
+Thermally modified strand-woven bamboo sits between domestic softwoods and [tropical hardwoods](/feed/43) on material price while matching or exceeding ipe on density, fire classification, and structural stability.
 
 Lumberyard debates rarely end over opinions, so hard engineering figures offer a better benchmark. The comparison table below lines up outdoor strand-woven bamboo against the four decking materials most frequently quoted for residential and light-commercial projects.
 
@@ -38,7 +38,7 @@ Lumberyard debates rarely end over opinions, so hard engineering figures offer a
 | Material Cost (USD/sq ft) | 7.50 to 11.50 | 2.50 to 4.50 | 5.50 to 8.50 | 14.00 to 22.00 | 6.50 to 12.00 |
 | Routine Surface Upkeep | Clean and oil every 12 to 24 months | Seal or stain every 1 to 2 years | Clean and oil every 1 to 2 years | Clean and oil every 12 to 18 months | Soap and water wash |
 
-Two figures immediately catch the eye of experienced carpenters. First, strand-woven bamboo delivers nearly four times the indentation resistance of pressure-treated southern yellow pine and roughly eight times the hardness of Western Red Cedar. Second, its low moisture-driven width movement cuts down the severe cupping, checking, and board twist that often hit fresh treated lumber after its first hot summer.
+Two figures immediately catch the eye of experienced carpenters. First, strand-woven bamboo delivers nearly four times the indentation resistance of pressure-treated southern yellow pine and roughly eight times the hardness of Western Red Cedar. Second, its low moisture-driven width movement cuts down the severe [cupping](/feed/5), checking, and board twist that often hit fresh treated lumber after its first hot summer.
 
 ## Real Pros of Upgrading to Bamboo Decking
 

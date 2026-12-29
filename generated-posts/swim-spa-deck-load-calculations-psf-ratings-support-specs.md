@@ -97,11 +97,11 @@ Structurally separating the swim spa pad from the surrounding deck apron blocks 
 
 ### Density, Slip Grip, and Corrosion
 
-Thermally modified strand-woven bamboo decking measures 1,150 to 1,200 kg/m3 (72 to 75 lb/ft3), adding 4.7 to 4.9 psf dead load at 20 mm thickness versus 1.8 to 2.0 psf for cedar. Around chloramine and saltwater splash zones, dense EN 350 Durability Class 1 bamboo resists rot and stays sure-footed when laid with grooved or micro-ribbed faces upward. Upgrade all hidden clips, fasteners, and brackets within 10 feet of water from coated steel or 304 stainless to **316 marine-grade stainless steel** to resist chemical pitting.
+Thermally modified [strand-woven bamboo decking](/feed/10) measures 1,150 to 1,200 kg/m3 (72 to 75 lb/ft3), adding 4.7 to 4.9 psf dead load at 20 mm thickness versus 1.8 to 2.0 psf for cedar. Around chloramine and saltwater splash zones, dense EN 350 Durability Class 1 bamboo resists rot and stays sure-footed when laid with grooved or micro-ribbed faces upward. Upgrade all hidden clips, fasteners, and brackets within 10 feet of water from coated steel or 304 stainless to **316 marine-grade stainless steel** to resist chemical pitting.
 
 ### Ventilation and Service Access Hatches
 
-Trapped vapor under recessed skirts accelerates board cupping. Keep at least 12 inches of cross-ventilated clearance below deck framing, add perimeter aluminum vents where skirting encloses the base, and seal every cut end-grain edge with end-wax emulsion. Build lift-out bamboo hatch panels spanning 30 to 42 inches deep in front of pump bays, and leave 18 to 24 inches of clearance behind the cabinet for cover lifters.
+Trapped vapor under recessed skirts accelerates board [cupping](/feed/5). Keep at least 12 inches of cross-ventilated clearance below deck framing, add perimeter aluminum vents where skirting encloses the base, and seal every cut end-grain edge with end-wax emulsion. Build lift-out bamboo hatch panels spanning 30 to 42 inches deep in front of pump bays, and leave 18 to 24 inches of clearance behind the cabinet for cover lifters.
 
 ## Pre-Build Permit and Delivery Checklist
 
