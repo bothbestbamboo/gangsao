@@ -56,3 +56,16 @@
   > Wide-angle 16:9 architectural editorial photograph of a newly installed modern backyard deck made from dark caramelized thermally modified strand-woven bamboo decking planks with crisp linear grain and razor-even 5 to 6 mm side-to-side expansion gaps running diagonally toward a minimalist cedar-and-glass residence in cool overcast morning daylight after light rain, subtle fresh water beads resting along plank edges and cleanly draining through open shadows revealing matte black joist flashing tape and discreet 316 stainless hidden fastener clips recessed inside side grooves, foreground low-angle depth capturing the uniform 12 mm perimeter clearance along a light limestone threshold, shot on a full-frame 24mm tilt-shift lens, realistic moisture and natural wood fiber textures, balanced neutral color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2026-12-30 - Pool House Wet Room Waterproofing: Drain Slopes and Glass Screens
+
+- **Slug**: `pool-house-wet-room-waterproofing-drain-slopes-glass-screens`
+- **Post URL**: https://www.gangsao.com/feed/48
+- **Image Name**: `pool-house-wet-room-waterproofing-drain-slopes-glass-screens.jpg`
+- **Local Path**: `client/public/images/posts/pool-house-wet-room-waterproofing-drain-slopes-glass-screens.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/pool-house-wet-room-waterproofing-drain-slopes-glass-screens.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a contemporary luxury pool house wet room opening directly onto a sunny backyard pool terrace, matte textured charcoal-grey large-format porcelain floor tiles sloping cleanly in a single plane toward a sleek wall-side brushed 316 stainless steel linear shower drain, a crisp frameless 10mm low-iron tempered glass shower screen anchored with minimalist stainless U-channel and wall clamps, warm recessed rain shower head on waterproofed smooth stone-look walls, dry sunlit vestibule beyond with dark caramelized strand-woven bamboo decking visible past a recessed threshold channel drain, soft natural morning daylight entering through floor-to-ceiling black-framed glass sliders, shot on a full-frame 24mm tilt-shift lens, realistic wet-zone textures and reflections, balanced natural color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
