@@ -69,3 +69,16 @@
   > Wide-angle 16:9 architectural editorial photograph of a contemporary luxury pool house wet room opening directly onto a sunny backyard pool terrace, matte textured charcoal-grey large-format porcelain floor tiles sloping cleanly in a single plane toward a sleek wall-side brushed 316 stainless steel linear shower drain, a crisp frameless 10mm low-iron tempered glass shower screen anchored with minimalist stainless U-channel and wall clamps, warm recessed rain shower head on waterproofed smooth stone-look walls, dry sunlit vestibule beyond with dark caramelized strand-woven bamboo decking visible past a recessed threshold channel drain, soft natural morning daylight entering through floor-to-ceiling black-framed glass sliders, shot on a full-frame 24mm tilt-shift lens, realistic wet-zone textures and reflections, balanced natural color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2026-12-31 - Aluminum vs. Timber Deck Joists: Span, Rot Resistance, and Total Cost
+
+- **Slug**: `aluminum-vs-timber-deck-joists-span-rot-cost`
+- **Post URL**: https://www.gangsao.com/feed/49
+- **Image Name**: `aluminum-vs-timber-deck-joists-span-rot-cost.jpg`
+- **Local Path**: `client/public/images/posts/aluminum-vs-timber-deck-joists-span-rot-cost.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/aluminum-vs-timber-deck-joists-span-rot-cost.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural construction editorial photograph of an upscale backyard elevated deck under active installation in crisp morning daylight, clean foreground showing straight matte black powder-coated 6063-T6 extruded aluminum deck joists with 304 stainless steel brackets and butyl isolation tape resting on concrete piers, adjacent framing section displaying freshly cut pressure-treated Southern Pine timber joists with galvanized hangers and black flashing tape for direct material comparison, a row of dark caramelized strand-woven bamboo deck boards staged cleanly across the rear joists, organized carpentry site with cordless impact driver and aluminum cutting saw on a distant workbench, natural residential garden and modern charcoal-and-cedar home facade in soft background focus, shot on a full-frame 24mm tilt-shift lens, realistic metallic anodized sheen and wood grain texture, neutral balanced color grading, sharp structural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
