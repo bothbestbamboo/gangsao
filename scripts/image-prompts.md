@@ -57,3 +57,16 @@
   > Wide-angle 16:9 architectural construction editorial photograph of an upscale backyard elevated deck under active installation in crisp morning daylight, clean foreground showing straight matte black powder-coated 6063-T6 extruded aluminum deck joists with 304 stainless steel brackets and butyl isolation tape resting on concrete piers, adjacent framing section displaying freshly cut pressure-treated Southern Pine timber joists with galvanized hangers and black flashing tape for direct material comparison, a row of dark caramelized strand-woven bamboo deck boards staged cleanly across the rear joists, organized carpentry site with cordless impact driver and aluminum cutting saw on a distant workbench, natural residential garden and modern charcoal-and-cedar home facade in soft background focus, shot on a full-frame 24mm tilt-shift lens, realistic metallic anodized sheen and wood grain texture, neutral balanced color grading, sharp structural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2027-01-01 - Recessed Hot Tub Deck Framing: Vault Access, Drainage, and Clearance
+
+- **Slug**: `recessed-hot-tub-deck-framing-vault-access-drainage-clearance`
+- **Post URL**: https://www.gangsao.com/feed/50
+- **Image Name**: `recessed-hot-tub-deck-framing-vault-access-drainage-clearance.jpg`
+- **Local Path**: `client/public/images/posts/recessed-hot-tub-deck-framing-vault-access-drainage-clearance.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/recessed-hot-tub-deck-framing-vault-access-drainage-clearance.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a modern backyard semi-recessed hot tub set cleanly inside an elevated deck built from dark caramelized thermally modified strand-woven bamboo decking planks with straight linear grain and crisp 5 to 6 mm spacing, the acrylic spa cabinet rising 16 inches above the finished deck plane with neatly framed flush removable bamboo equipment access hatch panels along the front bay displaying discreet recessed matte brushed 316 stainless steel flush ring pulls, narrow perimeter shadow gap and recessed stainless linear drain channel separating the deck frame from the tub lip, insulated charcoal spa cover neatly folded back on a sleek black pivot cover lifter with generous rear wall clearance, minimalist cedar-and-glass residence and soft ornamental grasses under calm golden-hour afternoon sunlight, gentle steam rising subtly from the clear blue spa water, shot on a full-frame 24mm tilt-shift lens, realistic wet-zone timber fiber and brushed metal textures, balanced natural color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
