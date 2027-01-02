@@ -57,3 +57,16 @@
   > Wide-angle 16:9 architectural editorial photograph of a modern backyard semi-recessed hot tub set cleanly inside an elevated deck built from dark caramelized thermally modified strand-woven bamboo decking planks with straight linear grain and crisp 5 to 6 mm spacing, the acrylic spa cabinet rising 16 inches above the finished deck plane with neatly framed flush removable bamboo equipment access hatch panels along the front bay displaying discreet recessed matte brushed 316 stainless steel flush ring pulls, narrow perimeter shadow gap and recessed stainless linear drain channel separating the deck frame from the tub lip, insulated charcoal spa cover neatly folded back on a sleek black pivot cover lifter with generous rear wall clearance, minimalist cedar-and-glass residence and soft ornamental grasses under calm golden-hour afternoon sunlight, gentle steam rising subtly from the clear blue spa water, shot on a full-frame 24mm tilt-shift lens, realistic wet-zone timber fiber and brushed metal textures, balanced natural color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+## 2027-01-02 - Solar Pergola Patio Canopies: Sizing, Power Output, and ROI Timeline
+
+- **Slug**: `solar-pergola-patio-canopies-sizing-power-output-roi`
+- **Post URL**: https://www.gangsao.com/feed/51
+- **Image Name**: `solar-pergola-patio-canopies-sizing-power-output-roi.jpg`
+- **Local Path**: `client/public/images/posts/solar-pergola-patio-canopies-sizing-power-output-roi.jpg`
+- **Cover URL**: https://www.gangsao.com/images/posts/solar-pergola-patio-canopies-sizing-power-output-roi.jpg
+- **Image Source**: `placeholder.jpg`
+- **Aspect Ratio**: `16:9`
+- **Prompt (EN)**:
+  > Wide-angle 16:9 architectural editorial photograph of a contemporary freestanding solar pergola patio canopy built from matte black powder-coated 6063-T6 extruded aluminum posts and beams supporting semi-transparent frameless bifacial glass-glass solar photovoltaic panels overhead, casting crisp geometric dappled shade across a raised patio finished in dark caramelized thermally modified strand-woven bamboo decking with neat linear grain and 5 mm spacing, concealed integrated perimeter beam gutters and brushed 316 stainless steel post base anchors resting cleanly on flush concrete piers beside a minimalist cedar-and-glass residence, understated charcoal outdoor lounge seating beneath the canopy, bright late-afternoon sunlight illuminating subtle solar cell reflections through clear sky, shot on a full-frame 24mm tilt-shift lens, realistic glass glare and natural timber fiber textures, balanced neutral color grading, sharp architectural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
+
+---
