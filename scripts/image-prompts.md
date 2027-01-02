@@ -2,20 +2,6 @@
 
 > Aspect Ratio: **16:9** (1 cover image per post). Local Directory: `client/public/images/posts/`.
 
-## 2026-12-28 - Solar Deck Lighting vs. Low-Voltage Wiring: Output and Lifespan
-
-- **Slug**: `solar-deck-lighting-vs-low-voltage-wiring-output-lifespan`
-- **Post URL**: https://www.gangsao.com/feed/46
-- **Image Name**: `solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg`
-- **Local Path**: `client/public/images/posts/solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg`
-- **Cover URL**: https://www.gangsao.com/images/posts/solar-deck-lighting-vs-low-voltage-wiring-output-lifespan.jpg
-- **Image Source**: `placeholder.jpg`
-- **Aspect Ratio**: `16:9`
-- **Prompt (EN)**:
-  > Wide-angle 16:9 architectural editorial photograph at blue hour twilight of a modern residential backyard deck crafted from dark caramelized thermally modified strand-woven bamboo decking planks with crisp linear grain and concealed fastener lines, showcasing warm 2700K low-voltage LED stair riser lights and subtle under-rail strip lighting casting clean pools of light across wide steps alongside a minimal matte-black post cap fixture with a tiny flush monocrystalline solar glass top for visual contrast, understated landscape framing with a cedar-and-glass residence in the soft background, realistic evening exposure balancing warm tungsten-like LED glow against deep twilight sky, shot on a full-frame 24mm tilt-shift lens, sharp architectural textures, balanced natural color grading, no overlaid text, no words, no letters, no watermark, no CGI gloss
-
----
-
 ## 2026-12-29 - Deck Board Gap Spacing Rules for Freeze-Thaw and Humid Climates
 
 - **Slug**: `deck-board-gap-spacing-rules-freeze-thaw-humid-climates`
@@ -57,6 +43,7 @@
   > Wide-angle 16:9 architectural construction editorial photograph of an upscale backyard elevated deck under active installation in crisp morning daylight, clean foreground showing straight matte black powder-coated 6063-T6 extruded aluminum deck joists with 304 stainless steel brackets and butyl isolation tape resting on concrete piers, adjacent framing section displaying freshly cut pressure-treated Southern Pine timber joists with galvanized hangers and black flashing tape for direct material comparison, a row of dark caramelized strand-woven bamboo deck boards staged cleanly across the rear joists, organized carpentry site with cordless impact driver and aluminum cutting saw on a distant workbench, natural residential garden and modern charcoal-and-cedar home facade in soft background focus, shot on a full-frame 24mm tilt-shift lens, realistic metallic anodized sheen and wood grain texture, neutral balanced color grading, sharp structural focus, no overlaid text, no words, no letters, no watermark, no CGI gloss
 
 ---
+
 ## 2027-01-01 - Recessed Hot Tub Deck Framing: Vault Access, Drainage, and Clearance
 
 - **Slug**: `recessed-hot-tub-deck-framing-vault-access-drainage-clearance`
